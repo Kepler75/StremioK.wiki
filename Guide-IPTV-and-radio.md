@@ -1,0 +1,87 @@
+[Home](Home) › [User guide](Home#user-guide)
+
+# IPTV and radio
+
+## Your playlists
+
+Settings › Content › **IPTV** › *Add playlist*, or a configuration file. A playlist is named
+after its file (`…/sports.m3u8`: *sports*) or its own name. **An Xtream account** (*Add Xtream
+account*): its server, username and password, a page each; once the server accepts them, its
+channels are a playlist (*Xtream · server*), with its TV guide. **A Stalker portal** (*Add Stalker
+portal*): its address (`http://portal.example.com/c/`) and the MAC address your provider
+registered; once the portal accepts them, its channels are a playlist (*Stalker · portal*), a row
+per genre. Its own TV guide isn't read: set one with *Guide link*. Each shows its channel and group
+counts, when it was last downloaded, and what went wrong (a failed refresh keeps the saved copy).
+
+- **▲ / ▼** set the order: a channel in two playlists comes from the first, and rows follow
+  the order.
+- OK on one: *Rename*, *Turn off* / *Turn on* (off: its channels hidden, its copy kept), *Edit
+  link*, *Guide link*, *Reload*, *Remove*.
+- **Auto-refresh** (*Off* by default): every hour, 3, 6 or 12 hours, all playlists and their
+  TV guides are downloaded again, as *Reload* does, so a channel whose guide came late is back
+  on the Guide tab. Never while something plays.
+
+## Films and series from an Xtream account
+
+An Xtream account's films and series come with its channels:
+
+- **Browse:** the Movies and Series tabs get a row per account, newest first (a show is one
+  tile, its episodes on its page); Discover lists them by the provider's categories (as genres),
+  and Search looks through them. The IPTV tab keeps the account's live channels only.
+- **On your own titles:** a film or episode you open from your addons lists the provider's copy
+  among its sources (*Xtream*). Order it, or turn it off, in Source ranking's addons list.
+- **The first time,** the account's list is read (a minute or two for a big one, then once a
+  day): until then the row, Search and the copies on your titles stay empty. *Reload* on the
+  account (Settings › Content › IPTV) reads its films and series again at once.
+- A copy plays only if the TV plays its file: MKV with DTS sound often doesn't.
+- An account whose server lists no films or series (some offer only live channels) adds
+  nothing; its entries play as the server marks them (live: no seeking).
+
+## Watching
+
+- **★ Favorites:** hold OK on a channel card, then *Add to favorites*. Your favorites are a
+  row of their own, first on the IPTV tab with all of them (up to 300), and come first on the
+  Guide tab.
+- **IPTV** and **Radio** rows, a row per group; a channel's details name its playlist.
+- **Films in a playlist:** a link to a file (`.mkv`, `.mp4`…, an Xtream `/movie/` or
+  `/series/` one) plays as a film you can scrub through; Continue Watching doesn't keep it.
+- **Sports:** channels marked `tvg-type="sport"` (or `"sports"`) go to the **Sports** tab instead.
+  StremioK's own mark: other players ignore it.
+- **Guide only:** channels marked `tvg-type="guide"` (no link needed) show on the Guide tab
+  alone; OK on a program finds that film in your addons (else Search).
+- **CH+ / CH−** switch through the row a channel came from; the channel you stop on starts after
+  a short pause, and BACK lands on its card.
+- **A channel's number:** type its position in that row (7, or 1 then 2 for 12); it says
+  "Channel 1_" while it waits for a second digit.
+- Live streams show **● LIVE**, with no seeking or resume.
+- **YouTube live** channels (`youtube.com`, `youtu.be` links) play too, and so does an Xtream
+  channel whose link leads to YouTube.
+- **Choppy sound** on some channels is fixed on its own: the channel restarts ("Fixing this
+  channel's sound…"), remembered for two weeks.
+- **Closed captions** in a channel's picture (CC1–CC4, as VLC shows them): Green lists *Closed
+  captions (CC1)*; picking one restarts the channel with them (next time too). Ones in your
+  default subtitle language turn on by themselves. HLS only: on Xtream, switch *Format* to HLS.
+
+## TV guide
+
+- **Where it comes from:** the guide link a playlist names (`url-tvg`), or an Xtream
+  playlist's (`get.php`) own guide. *Guide link* (OK on a playlist) sets another, or puts back
+  the automatic one. The sideloaded app or TizenBrew reads it, again every 6 hours, or at once
+  with the playlist's *Reload* (its limits: [TV guide](Technical-IPTV#tv-guide)).
+- A channel is matched by its `tvg-id`, else by its name. One without a logo in its playlist
+  gets the guide's.
+- **Channel cards** show what's on now and how far along it is; Home's details strip adds its
+  description and what's next.
+- **While a channel plays,** the bar at the bottom shows Now and Next, with their times.
+- **Hold OK on a channel card** for its schedule, from 2 hours ago to tomorrow: *▶ Watch now*
+  plays it, *★ Add to / Remove from favorites*, and OK on a program shows its description.
+- A guide's **program pictures** show in the details strip (a channel's card, the Guide tab).
+- **The Guide tab** (once a guide is read): your channels with a guide, a row each, across 2½
+  hours from the current half hour, with a line at the time now. ← / → go from program to
+  program (the hours move along past the edge), ↑ / ↓ to the channel above or below at the same
+  time. The details strip describes the focused program; OK on what's on now plays the channel
+  (CH+ / CH− then go through the Guide's channels), on a later one shows its description. BACK,
+  or a channel that stops, lands on the channel you ended on, at the time now.
+- **Hold OK on a program** in the Guide tab: *▶ Watch now* (what's on now), *★ Add to / Remove
+  from favorites* (its channel), and *Find in your addons*: a film opens its page with your
+  sources, anything else Search.

@@ -1,0 +1,102 @@
+[Home](Home) › [Settings reference](Home#settings-reference)
+
+# Content
+
+## Addons
+
+Adding, importing, ordering and managing addons is in the user guide's
+[Getting started](Guide-Getting-started#add-your-addons). Each addon shows its logo, or its initial when
+it has none or the logo can't be loaded.
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *+ Add addon* | a manifest link | Adds an addon (`https://…/manifest.json`, or a `stremio://` install link). Only v3 addons work. |
+| *Import addons from your Stremio account* | | Lists your Stremio account's addons to tick and import. |
+| *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
+| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads it, switches it off (kept, not asked for anything) or on, removes it, shows a QR code of its link (with your tokens: show it only to your own devices) or of its setup page, or moves it. Higher addons describe titles first. |
+| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon's answer. Longer helps an addon hosted where it sleeps when unused: it fails the first time and answers the next. |
+| *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
+
+## AIOManager
+
+Settings › Content › Addons › *AIOManager* (the sideloaded app or TizenBrew).
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Address* | ElfHosted, Midnight's, Yeb's, Kuu's, *Another address…* | Your AIOManager instance. |
+| *API key* | your account's | Shown as `••••1234`. A key AIOManager refuses is forgotten and asked for again. |
+| *↻ Sync with AIOManager* | | Lists what it would refresh, add or remove, none ticked; *Apply N* does the ticked ones. |
+| *Forget AIOManager* | | Clears the address, the key and the record of what came from it. Your addons stay. |
+
+## Streaming server
+
+A Stremio streaming server or a TorrServer on your network (a computer or a NAS) plays the
+sources that are only torrents; Stremio's can also convert a video the TV can't play.
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with the Stremio app for computers (port 11470) or on its own; TorrServer's usual port is 8090. |
+| *Address* | its link, e.g. `http://192.168.0.10:11470` | *Test* says whether it answers. |
+| *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source has to start playing before the next source: finding people sharing it takes a while. |
+| *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted by the server, before the next source. The 2017 TV can't play what it converts. |
+
+## Integrations
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *TMDB* | an API key | Episode stills and ratings, *Cast & more*, collections, "More like this", where to watch, episode trailers, Browse and People in Discover, the People row in Search. |
+| *OMDb* | an API key | IMDb episode ratings (the ★ Episode ratings grid). |
+| *MDBList* | an API key | The ratings line on title pages (IMDb, Rotten Tomatoes, audience score, Metacritic, Letterboxd). |
+| *Where to watch: country* | **automatic** (the TV's language region; US when it has none), or a country | The country for TMDB's where-to-watch services and Discover's Browse catalogs. |
+| *Trakt account* | connect / disconnect | See [Trakt](Guide-Trakt). |
+| *Trakt sync* | *Sync now*, *Let them go* | When it last synced, changes waiting, and any Trakt refused with what it said. |
+
+## IPTV
+
+Your M3U playlists: *Add playlist*, *Add Xtream account* (server, username, password: checked,
+then its channels and guide added; OK on it for *Format*: **MPEG-TS** or HLS), *Add Stalker portal*
+(its address and MAC address: checked, then its channels added), ▲ / ▼ to order
+them, and OK on one for *Rename*, *Turn off* /
+*Turn on*, *Edit link*, *Guide link* (empty: the playlist's own TV guide), *Reload*, *Remove*.
+Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio).
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | All playlists and their TV guides downloaded again, as *Reload* does. |
+| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal listing its channels page by page is read (100 pages: about 1,400 channels). *Whole portal*, up to 30,000: many minutes on every *Reload* and *Auto-refresh*, IPTV rows waiting for a first read, and a portal may slow down, cut off or block a MAC address that asks so much. |
+
+## YouTube
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *YouTube in Search* | **On**, Off | Adds YouTube · Videos, Channels and Live now rows to Search. |
+| *+ Add catalog* | a channel, playlist or search | Up to 40 catalogs, shown as Home feeds and Discover catalogs. A source containing `{term}` becomes a search-only catalog. |
+| Each catalog | *Rename*, *Source*, *Search type* (**Auto**, Videos, Channels, Live now), *Sort order* (**Relevance**, Upload date, Views, Rating; for searches), *Type* (**YouTube**, or your own, like "Podcasts"), *Turn off*, *Remove*, ▲ / ▼ | Live now with a channel: what it's streaming. |
+| *+ Copy from YouTubio* | | With a YouTubio addon installed: its catalogs become yours. |
+| *Video titles* | **Original**, English | Titles in the language they were uploaded in, or as YouTube translates them. |
+| *SponsorBlock* | **On**, Off | Sections other viewers marked, on every YouTube video except trailers. |
+| *SponsorBlock sections* | Skip, Ask, Show on the bar, Off, for each kind | By default sponsors are **skipped**, self-promotion and interaction reminders **asked**, intros, endcards, previews, filler and non-music **shown**. |
+| *DeArrow titles* / *DeArrow thumbnails* | **On**, Off | Titles and thumbnails other viewers rewrote, on StremioK's own YouTube cards and pages. |
+
+## Streaming apps
+
+The apps a title's "where to watch" sources open. Most are found by name without being listed;
+list the one to use where the TV has several for a service. Your apps first (OK removes one),
+then this TV's apps to add (OK adds one; hidden system apps on request). App IDs differ between
+TV models, so the list comes from the TV itself. On the TV only.
+
+## USB drive
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| Each drive | *Index again* | Its index: videos, how many are matched, when. |
+| *Match videos to titles* | **Off (not asked yet)**, On, Off | Whether file names are looked up with your search addons. Asked the first time a folder has videos to match. |
+| *Show hidden files* | **Off**, On | Lists files starting with "." and the system folders. |
+| *Clear the USB index* | | Title pages stop offering the drive's files; Local still browses it. |
+| *Forget matches* | | Every video is matched again from its name, yours too. |
+
+## Import configuration file
+
+A link to a text file (up to 256 KB) with one addon link, playlist link or API key per line;
+lines starting with `#` are ignored. What it has is listed to tick and import. See
+[Getting started](Guide-Getting-started#add-your-addons).

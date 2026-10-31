@@ -1,0 +1,28 @@
+[Home](Home) › [Settings reference](Home#settings-reference)
+
+# Diagnostics
+
+The Diagnostics page also says how StremioK was installed (sideloaded `.wgt` or TizenBrew) and
+whether its YouTube service is running. Nothing in Diagnostics leaves the TV.
+
+## Logs
+
+The last 200 problems since StremioK started (failed downloads, playback and script errors,
+storage full), newest first, with keys, tokens and passwords masked; *Clear log*. When
+StremioK closed without being exited (a crash, or the TV closing it), the next launch says so,
+with its last steps. *Startup* shows how long this launch and the one before took. See
+[Troubleshooting](Troubleshooting-Where-to-look).
+
+## Storage
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Use the TV's database* | **On**, Off | The database holds StremioK's big copies (Home's saved rows, IPTV playlist copies, USB drive indexes, your Trakt history). Off, they're kept in the settings storage instead (about 5 MB in all) and the database is deleted. |
+| *TV storage* | | What StremioK keeps, item by item, with sizes (its saved TV guides too), and the TV's free disk space. |
+| *Tidy up the TV's database* | | Gives back the space of old versions the TV hasn't cleared out. |
+| *Clear saved copies* | | Gives up the copies that can be made again (Home's saved rows, IPTV playlist copies, saved TV guides and Xtream lists, the USB index). |
+
+## Installed apps
+
+The TV's apps with their IDs (hidden system apps on request). OK on one opens it: a check of
+which apps StremioK may launch from this install. On the TV only.
