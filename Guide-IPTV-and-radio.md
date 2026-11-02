@@ -79,10 +79,10 @@ An Xtream account's films and series come with its channels:
 - A guide's **program pictures** show in the details strip (a channel's card, the Guide tab).
 - **The Guide tab** (once a guide is read): your channels with a guide, a row each, across 2½
   hours from the current half hour, with a line at the time now. ← / → go from program to
-  program (the hours move along past the edge), ↑ / ↓ to the channel above or below at the same
-  time. The details strip describes the focused program; OK on what's on now plays the channel
+  program (the hours move past the edge), ↑ / ↓ to the channel above or below at the same
+  time. The details strip describes the focused program; OK on what's on now (or a row still *Loading…*) plays the channel
   (CH+ / CH− then go through the Guide's channels), on a later one shows its description. BACK,
-  or a channel that stops, lands on the channel you ended on, at the time now.
+  or a channel that stops, lands on the channel you ended on.
 - **Hold OK on a program** in the Guide tab: *▶ Watch now* (what's on now), *★ Add to / Remove
   from favorites* (its channel), and *Find in your addons*: a film opens its page with your
   sources, anything else Search.

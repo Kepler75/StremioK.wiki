@@ -33,6 +33,7 @@
 - [Audio and subtitles](Troubleshooting-Audio-and-subtitles)
 - [Skip prompts](Troubleshooting-Skip-prompts)
 - [YouTube and trailers](Troubleshooting-YouTube-and-trailers)
+- [Home](Troubleshooting-Home)
 - [IPTV](Troubleshooting-IPTV)
 - [Trakt](Troubleshooting-Trakt)
 - [USB drive](Troubleshooting-USB-drive)

@@ -7,10 +7,10 @@
 - **Tabs:** **Watching**, **Calendar**, **Movies**, **Series**, **IPTV**, **Guide**, **Radio**,
   **Sports**, **YouTube** and **Local**, each shown when there's something for it (from your
   addons, playlists and their TV guides, YouTube catalogs or a USB drive). IPTV has live TV
-  only: an addon's catalog of another kind (a debrid library) goes to Movies or Series by what
-  it lists, or, when that's unclear, to Discover only. Picking a tab puts focus on its first title. Put the
-  menu in your own order, or hide a tab you never use, in Settings › Appearance › *Menu*; order
-  and hide the rows in *Home feeds*.
+  only: an addon's other catalogs (a debrid library) go to Movies or Series by what
+  they list, else to Discover. Picking a tab puts focus on its first title. Put the
+  menu in your own order, or hide tabs, in Settings › Appearance › *Menu*; order
+  and hide the rows in *Home feeds*; pick the tab StremioK opens on in *Start on*.
 - A row shows up to 30 of a catalog's titles (more: Settings › Appearance › *Titles in a
   Home row*); [Discover](#discover) has the rest.
 - A details strip above the rows describes the focused title: its logo (or name), year,

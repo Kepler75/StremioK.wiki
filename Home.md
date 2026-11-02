@@ -62,6 +62,7 @@ What to do when something doesn't work. For how things are meant to work, see th
 - [Audio and subtitles](Troubleshooting-Audio-and-subtitles)
 - [Skip prompts](Troubleshooting-Skip-prompts)
 - [YouTube and trailers](Troubleshooting-YouTube-and-trailers)
+- [Home](Troubleshooting-Home)
 - [IPTV](Troubleshooting-IPTV)
 - [Trakt](Troubleshooting-Trakt)
 - [USB drive](Troubleshooting-USB-drive)
