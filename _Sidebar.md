@@ -20,6 +20,7 @@
 - [Content](Settings-Content)
 - [Playback](Settings-Playback)
 - [Appearance](Settings-Appearance)
+- [Home](Settings-Home)
 - [Diagnostics](Settings-Diagnostics)
 
 **Troubleshooting**

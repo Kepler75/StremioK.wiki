@@ -9,9 +9,9 @@
   addons, playlists and their TV guides, YouTube catalogs or a USB drive). IPTV has live TV
   only: an addon's other catalogs (a debrid library) go to Movies or Series by what
   they list, else to Discover. Picking a tab puts focus on its first title. Put the
-  menu in your own order, or hide tabs, in Settings › Appearance › *Menu*; order
+  menu in your own order, or hide tabs, in Settings › Home › *Menu*; order
   and hide the rows in *Home feeds*; pick the tab StremioK opens on in *Start on*.
-- A row shows up to 30 of a catalog's titles (more: Settings › Appearance › *Titles in a
+- A row shows up to 30 of a catalog's titles (more: Settings › Home › *Titles in a
   Home row*); [Discover](#discover) has the rest.
 - A details strip above the rows describes the focused title: its logo (or name), year,
   runtime, rating, genres and synopsis.
@@ -96,7 +96,7 @@ Search (top menu) asks every addon catalog that can search.
 
 - **One row per catalog**, named like its Home feed ("Series · Popular · Cinemeta"), each in
   its addon's order (best match first); IPTV groups share one row per type. Order and hide
-  the rows in Settings › Appearance › *Search results*.
+  the rows in Settings › Home › *Search results*.
 - Rows appear as their catalogs answer, and can be browsed meanwhile; a line above them says
   how many have answered ("Searching “fast”… 2 of 5 sources answered"), then names any that
   didn't. A row loads more as you move right.

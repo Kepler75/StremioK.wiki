@@ -18,7 +18,7 @@
 | Guide | The Guide tab (instead of the TV's own guide). |
 
 **Number keys outside the player** (not while typing) pick the top menu's items, left to right:
-**1** Watching, then the rest in the menu's order (Settings › Appearance › *Menu*); **0**
+**1** Watching, then the rest in the menu's order (Settings › Home › *Menu*); **0**
 Settings. With Watching, Movies, Series and IPTV showing, 5 is Discover and 6
 Search.
 

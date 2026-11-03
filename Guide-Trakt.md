@@ -19,7 +19,7 @@ do; there's nothing else to set up.
   85% it stays in progress. Leaving StremioK with the TV's Home button past 80% sends nothing:
   you may come back to it.
 - YouTube videos are never sent: they aren't Trakt's.
-- **Rows on Home**, read from your Trakt account (also in Discover; ordered and hidden in Settings › Appearance › *Home feeds*):
+- **Rows on Home**, read from your Trakt account (also in Discover; ordered and hidden in Settings › Home › *Home feeds*):
   **Series · Up next** (the next episode of the 15 shows you watched most recently) and
   **Movies / Series · Watchlist**. They refresh when StremioK starts, a few seconds after you
   watch or mark something, and every 15 minutes.

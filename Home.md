@@ -36,8 +36,8 @@ How to use StremioK, task by task.
 Every setting, where it is, its choices and what it does. Defaults are in **bold**. For how to
 use the features, see the [user guide](#user-guide).
 
-Settings (**Settings ⚙**, at the end of the top menu, or **0** on the remote) has four groups:
-[Content](Settings-Content), [Playback](Settings-Playback), [Appearance](Settings-Appearance) and
+Settings (**Settings ⚙**, at the end of the top menu, or **0** on the remote) has five groups:
+[Content](Settings-Content), [Playback](Settings-Playback), [Appearance](Settings-Appearance), [Home](Settings-Home) and
 [Diagnostics](Settings-Diagnostics). Each opens a page of its sections. BACK goes up a level, onto the
 row you came from. Wherever a setting asks for a link or text, **▣ From your phone** sends it
 from your phone instead (see the [user guide](Guide-Getting-around#typing-or-sending-from-your-phone)).
@@ -46,6 +46,7 @@ In a list you order, ▲ / ▼ move an item one place and ⇈ / ⇊ move it to t
 - [Content](Settings-Content)
 - [Playback](Settings-Playback)
 - [Appearance](Settings-Appearance)
+- [Home](Settings-Home)
 - [Diagnostics](Settings-Diagnostics)
 
 ## Troubleshooting
