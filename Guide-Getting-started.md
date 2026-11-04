@@ -58,11 +58,11 @@ way can be combined with the others.
   file at a link (up to 256 KB). Each line can be an addon link, an IPTV playlist link
   (`….m3u` / `….m3u8`, with a query after it too, or an Xtream-style
   `get.php?username=…&password=…&type=m3u_plus`), an 8-character OMDb key, a 32-character
-  TMDB key or a 25-character MDBList key. Blank lines and lines starting with `#` are
-  ignored. Nothing is imported at once: what the file has is listed (each addon, playlist
-  and key), none ticked; tick what you want (*Select all* for everything you haven't got) and
-  *Import N*. What you already have is shown as such and can't be ticked; a key replaces the
+  TMDB key or a 25-character MDBList key. Blank and `#` lines are ignored. Nothing is imported at once: what the file has is listed, none ticked; tick what you want (*Select all* for everything you haven't got) and
+  *Import N*. What you have already can't be ticked; a key replaces the
   one you have, so the list says so.
+- **A backup:** [*Export configuration*](Settings-Content#export-configuration) gives your phone
+  such a file, settings included.
 
 **Where an addon came from** shows as a small letter badge after its name: **S** (purple)
 from your Stremio account, **A** (teal) added or kept by an AIOManager sync, **C** (gray) from

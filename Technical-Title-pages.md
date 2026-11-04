@@ -9,6 +9,9 @@
   series. Only the rest of a catalog of another type (an IPTV or sports addon's) is taken for
   live channels, played straight away; "No playable source for this channel" is noted in
   Diagnostics (which, and why).
+- **A series by its details:** a title whose details say it's a series, or list numbered
+  episodes (season and episode) without files of their own, opens on its seasons and
+  episodes, whatever its card or row called it (a film, *anime*, *other*).
 - **Anime ids and IMDb ids:** a movie known by an anime database's id (`mal:32281`) whose
   details also give its IMDb id (AIOMetadata's do) has its sources asked for by both: addons
   that gather from others (AIOStreams) ask only their anime sources by the anime id (Your Name.:

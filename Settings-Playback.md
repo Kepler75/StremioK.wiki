@@ -8,7 +8,7 @@
 |---------|---------|--------------|
 | *Preferred language* | **Default (first track)**, a language | The audio track picked when there's one in it. |
 | *Second choice* | **none**, a language | Picked when there's none in the preferred language. |
-| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick picks the track before the video starts. Safe picks it once playback runs, then reloads the audio 6 seconds back; use it if Quick names your language but you hear another. Live streams always switch the Safe way. |
+| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick picks the track before the video starts. Safe picks it once playback runs, reloading the audio 6 seconds back: for when Quick names your language but you hear another. Live streams always switch the Safe way. |
 
 ## Subtitles
 
@@ -43,8 +43,8 @@
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump. FF / REW jump three steps; holding a direction speeds up. |
-| *Reconnect live channels* | Off, **A few times**, Keep trying | A live channel that drops (its connection lost, or it freezes or ends) opens again at the live edge. A few times: up to 3 in 5 minutes. Keep trying: no limit, each try a little later (up to a minute apart); BACK stops it. Off: the player closes. |
-| *Buffer* | **Normal (the TV's own)**, More, Most | How much the TV's player loads before it starts and after running dry (More: 8 and 10 seconds; Most: 15 and 20). It applies from the next video. More takes a little longer to start but runs dry less on a slow connection. A 2017 TV stays within a few seconds' worth more. |
+| *Reconnect live channels* | Off, **A few times**, Keep trying | A live channel that drops (lost, frozen or ended) opens again at the live edge. A few times: up to 3 in 5 minutes. Keep trying: no limit, tries spaced up to a minute; BACK stops it. Off: the player closes. |
+| *Buffer* | **Normal (the TV's own)**, More, Most | How much the TV's player loads before it starts and after running dry (More: 8 and 10 seconds; Most: 15 and 20). More starts a little slower but runs dry less on a slow connection. A 2017 TV stays within a few seconds' worth more. |
 
 ## Source ranking
 
@@ -53,11 +53,11 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Played before first* | **On**, Off | Sources that played for this title (or, for a series, like its recent episodes') come first. Off, they rank like any other. |
+| *Played before first* | **On**, Off | Sources that played for this title (or, for a series, like its recent episodes') come first; Off, they rank like others. |
 | *Filters ›* | a page (below) | What's left out, or sent to the bottom. |
 | *When you press Play ›* | a page (below) | Whether the list shows, and what happens when a source doesn't start. |
 | The criteria, in order | ▲ / ▼ to move, OK to turn on or off | What orders the sources (see [The criteria](#the-criteria)). *Restore defaults* puts them back. |
-| *Addons* (Feed sources) | ▲ / ▼, OK to turn off | The addons that give sources: their order (also the order they're asked in; a file two offer is listed under the higher one). One turned off isn't asked. |
+| *Addons* (Feed sources) | ▲ / ▼, OK to turn off | The addons that give sources, in the order they're asked (a file two offer is listed under the higher one). One turned off isn't asked. |
 
 **Filters:**
 
@@ -71,8 +71,8 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Skip the source list* | **Off**, On | On, *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source as soon as the addons have answered, without showing the list (with nothing playable, it shows as usual). The remote's ▶ Play key does this whichever you choose. |
-| *The next source if one doesn't start* | **On**, Off | A source the TV refuses, or that hasn't started after 45 seconds, gives way to the next, up to 3 more. Off: back to the list at once. Not for live channels, YouTube videos or USB files. |
+| *Skip the source list* | **Off**, On | On, *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source once the addons have answered, without the list (with nothing playable, it shows). The remote's ▶ Play key does this whichever you choose. |
+| *The next source if one doesn't start* | **On**, Off | A source the TV refuses, or that hasn't started after 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not for live channels, YouTube or USB files. |
 
 ### Size limits
 
@@ -106,7 +106,7 @@ them.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| Each row | **Working**, Not working | Something becomes *Working* once a source with it has played for a couple of seconds, and *Not working* after failing with two different files. OK switches it by hand. |
+| Each row | **Working**, Not working | *Working* once a source with it has played a couple of seconds, *Not working* after failing with two different files. OK switches it by hand. |
 | *Mark "Not working" automatically* | **On**, Off | Off, failed starts aren't recorded; what's marked stays. |
 | *Resolutions* | 4K, 1440p, 1080p, 720p, SD, Unknown: **Allowed**, Not allowed | A resolution not allowed sends its sources to the bottom at once. |
 | *Forget all formats* | | Starts over (the resolutions stay as you set them). |
@@ -115,4 +115,4 @@ them.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Private viewing* | **Off**, On | On, what you play isn't recorded: see [Privacy](Privacy#private-viewing). It stays on until turned off; StremioK's name at the top is drawn as an outline meanwhile. UP › *◐ Private* turns it on or off for what's playing. |
+| *Private viewing* | **Off**, On | On, what you play isn't recorded: see [Privacy](Privacy#private-viewing). It stays on until turned off; StremioK's name at the top shows as an outline. UP › *◐ Private* turns it on or off for what's playing. |

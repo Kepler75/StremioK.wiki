@@ -13,8 +13,8 @@ it has none or the logo can't be loaded.
 | *+ Add addon* | a manifest link | Adds an addon (`https://…/manifest.json`, or a `stremio://` install link). Only v3 addons work. |
 | *Import addons from your Stremio account* | | Lists your Stremio account's addons to tick and import. |
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
-| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads it, switches it off (kept, not asked for anything) or on, removes it, shows a QR code of its link (with your tokens: show it only to your own devices) or of its setup page, or moves it. Higher addons describe titles first. |
-| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon's answer. Longer helps an addon hosted where it sleeps when unused: it fails the first time and answers the next. |
+| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads it, switches it off (kept, not asked for anything) or on, removes it, shows a QR code of its link (with your tokens: for your own devices) or setup page, or moves it. Higher addons describe titles first. |
+| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon. Longer helps one that sleeps when unused (it fails the first time, then answers). |
 | *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
 
 ## AIOManager
@@ -37,8 +37,8 @@ sources that are only torrents; Stremio's can also convert a video the TV can't 
 |---------|---------|--------------|
 | *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with the Stremio app for computers (port 11470) or on its own; TorrServer's usual port is 8090. |
 | *Address* | its link, e.g. `http://192.168.0.10:11470` | *Test* says whether it answers. |
-| *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source has to start playing before the next source: finding people sharing it takes a while. |
-| *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted by the server, before the next source. The 2017 TV can't play what it converts. |
+| *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source gets to start before the next: finding people sharing it takes a while. |
+| *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted, before the next. The 2017 TV can't play what it converts. |
 
 ## Integrations
 
@@ -63,7 +63,7 @@ Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio)
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | All playlists and their TV guides downloaded again, as *Reload* does. |
-| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal listing its channels page by page is read (100 pages: about 1,400). *Whole portal*, up to 30,000: many minutes on every *Reload* and *Auto-refresh*, and a portal may slow down, cut off or block a MAC that asks so much. A portal's *Channel groups* read only those instead. |
+| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal listing its channels page by page is read (100 pages: about 1,400). *Whole portal*, up to 30,000: many minutes each *Reload* and *Auto-refresh*; a portal may slow down or block a MAC that asks so much. A portal's *Channel groups* read only those instead. |
 
 ## YouTube
 
@@ -90,7 +90,7 @@ TV models, so the list comes from the TV itself. On the TV only.
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | Each drive | *Index again* | Its index: videos, how many are matched, when. |
-| *Match videos to titles* | **Off (not asked yet)**, On, Off | Whether file names are looked up with your search addons. Asked the first time a folder has videos to match. |
+| *Match videos to titles* | **Off (not asked yet)**, On, Off | Whether file names are looked up with your search addons; asked the first time a folder has videos to match. |
 | *Show hidden files* | **Off**, On | Lists files starting with "." and the system folders. |
 | *Clear the USB index* | | Title pages stop offering the drive's files; Local still browses it. |
 | *Forget matches* | | Every video is matched again from its name, yours too. |
@@ -98,5 +98,12 @@ TV models, so the list comes from the TV itself. On the TV only.
 ## Import configuration file
 
 A link to a text file (up to 256 KB) with one addon link, playlist link or API key per line;
-lines starting with `#` are ignored. What it has is listed to tick and import. See
-[Getting started](Guide-Getting-started#add-your-addons).
+`#` lines are ignored. From your phone: its link, or the file (chosen or pasted). What it has
+is listed to tick and import. See [Getting started](Guide-Getting-started#add-your-addons).
+
+## Export configuration
+
+Your addons (in order), playlists and Stalker portals (names, guide links), API keys
+and settings (not your Trakt sign-in, history or progress), as a file your phone copies or
+downloads, to import later. It holds your passwords and keys: keep it private. Imported
+settings replace yours (StremioK restarts).
