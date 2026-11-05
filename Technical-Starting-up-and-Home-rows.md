@@ -29,6 +29,13 @@
   settings storage, read at once, and the whole (up to 60 rows, about 1.5 MB) in the TV's
   database, written without holding up the remote. The whole replaces the snapshot a moment
   later, unless fresh rows came first.
+- **The Modern look** (Settings › Appearance › *Look*): `css/modern.css`, every rule under
+  `body.look-modern` (Classic untouched). On the title tabs (not the live ones or Local) the
+  focused title's backdrop fills the screen; its logo, facts and synopsis sit just above the
+  rows, sized per zoom (`zoom-110` … `zoom-140`). Continue
+  Watching and the Calendar use Cinemeta's backdrop and logo for an IMDb id; a YouTube video,
+  its 1280×720 thumbnail (`maxresdefault`, else `hq720`). *Effects* adds `fx-full` (blur, fades,
+  motion); Auto where the browser can blur behind a panel (`backdrop-filter`: Tizen 6 and later).
 - If the stylesheet doesn't apply on a cold start, it's asked for again (through one extra
   stylesheet link, at once and after 1, 2, 4 and 8 s). StremioK starts as soon as it applies,
   or after that anyway (noted in Diagnostics).

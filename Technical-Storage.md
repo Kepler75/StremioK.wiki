@@ -9,14 +9,12 @@
   settings, addons or playlists clears regenerable caches (saved Home rows, playlist copies, show
   info, saved manifests) until it fits; if it still can't be saved, you're told and it's in
   Diagnostics.
-- **When the database is full:** when something large compared with what the TV allows doesn't
-  fit, Home's saved rows are given up first, then a USB drive's index, then playlist copies, one
-  kind at a time until it fits. A refusal for something small isn't that (the TV refuses even a
-  few KB at times, for a while: right after an install, or while its database catches up on
-  space it hasn't reclaimed yet): nothing is given up, and it's tried again a minute later, up
-  to three times (meanwhile the Trakt history is kept in the settings storage). Each refusal is
-  noted in Diagnostics with the item's size, what the TV allows and uses, and its free disk
-  space. The Trakt history is only saved again when it changed.
+- **When the database is full:** something large that doesn't fit gives up Home's saved rows
+  first, then a USB drive's index, then playlist copies, one kind at a time. A small item refused
+  (the TV does that for a while after an install, or while it reclaims space) gives up nothing:
+  it's tried again a minute later, up to three times (the Trakt history meanwhile in the settings
+  storage). Each refusal is noted in Diagnostics with the item's size, what the TV allows and
+  uses, and its free space. The Trakt history is saved again only when it changed.
 - **TV storage** (Diagnostics › Storage) shows how much the TV says the database uses of what it
   allows, how much of that is StremioK's own data and how much the database's own (old versions
   of items saved again), each item with its size, how many times it was saved since StremioK

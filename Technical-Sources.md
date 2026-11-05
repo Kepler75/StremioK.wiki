@@ -49,7 +49,7 @@
 - **Where to watch** sources are recognized by the address they link to or the addon's label,
   never by the file name. An app opens if it's the app the link names, else your listed
   streaming app for it (matched by name across spellings; a service's Amazon or Apple TV channel
-  opens that app), else the one visible installed app for it. An addon can't pick any other app:
-  the app a link names is used only if it's one of your streaming apps or a visible app for that
-  same service, never a hidden or system app. A where-to-watch addon's app link for the title (a
-  `tizenUrl`) is handed to the app the way the TV's Smart Hub does.
+  opens that app), else the one visible installed app for it. An addon can't pick another: the
+  app a link names is used only if it's one of your streaming apps or a visible one for that
+  service, never a hidden or system app. A `tizenUrl` (a where-to-watch addon's app link) is
+  handed over as the TV's Smart Hub does.

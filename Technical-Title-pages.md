@@ -2,16 +2,18 @@
 
 # Title pages
 
-- **Which cards open a title page:** a card opens its title page when the item is a movie or
-  series itself, or has a title's id (`tt…`, `tmdb:`, `tvdb:`, `mal:`, `kitsu:`, `anilist:`,
-  `anidb:`, `tvmaze:`), whatever its catalog's type: AIOMetadata's *anime* catalogs (MAL By
-  Studio…) list films and shows, and its "anime.movie" / "anime.series" are taken as movie /
-  series. Only the rest of a catalog of another type (an IPTV or sports addon's) is taken for
-  live channels, played straight away; "No playable source for this channel" is noted in
-  Diagnostics (which, and why).
+- **Which cards open a title page:** a movie or series, or anything with a title's id (`tt…`,
+  `tmdb:`, `tvdb:`, `mal:`, `kitsu:`, `anilist:`, `anidb:`, `tvmaze:`), whatever its catalog's
+  type (AIOMetadata's *anime* catalogs list both; its "anime.movie" / "anime.series" count as
+  movie / series), and anything of type *anime* or *other* (a debrid library, an addon's own
+  ids: `cnc:…`). The rest of a catalog of another type (an IPTV or sports addon's) is taken for
+  live channels, played at once; "No playable source for this channel" is noted in Diagnostics
+  (which, and why).
 - **A series by its details:** a title whose details say it's a series, or list numbered
   episodes (season and episode) without files of their own, opens on its seasons and
   episodes, whatever its card or row called it (a film, *anime*, *other*).
+- **Episode stills:** the addon's; with a TMDB key, TMDB's where it has none or its picture
+  doesn't load (some long shows' are missing past their first seasons).
 - **Anime ids and IMDb ids:** a movie known by an anime database's id (`mal:32281`) whose
   details also give its IMDb id (AIOMetadata's do) has its sources asked for by both: addons
   that gather from others (AIOStreams) ask only their anime sources by the anime id (Your Name.:

@@ -8,7 +8,7 @@
 |---------|---------|--------------|
 | *Preferred language* | **Default (first track)**, a language | The audio track picked when there's one in it. |
 | *Second choice* | **none**, a language | Picked when there's none in the preferred language. |
-| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick picks the track before the video starts. Safe picks it once playback runs, reloading the audio 6 seconds back: for when Quick names your language but you hear another. Live streams always switch the Safe way. |
+| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick picks the track before the video starts; Safe once playing, reloading the audio 6 seconds back (when Quick names your language but you hear another). Live streams always switch Safely. |
 
 ## Subtitles
 
@@ -43,8 +43,9 @@
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump. FF / REW jump three steps; holding a direction speeds up. |
-| *Reconnect live channels* | Off, **A few times**, Keep trying | A live channel that drops (lost, frozen or ended) opens again at the live edge. A few times: up to 3 in 5 minutes. Keep trying: no limit, tries spaced up to a minute; BACK stops it. Off: the player closes. |
-| *Buffer* | **Normal (the TV's own)**, More, Most | How much the TV's player loads before it starts and after running dry (More: 8 and 10 seconds; Most: 15 and 20). More starts a little slower but runs dry less on a slow connection. A 2017 TV stays within a few seconds' worth more. |
+| *Reconnect live channels* | Off, **A few times**, Keep trying | A channel that drops (lost, frozen or ended) opens again at the live edge: 3 times in 5 minutes, or with no limit, up to a minute apart (BACK stops it). Off: the player closes. |
+| *Buffer* | **Normal (the TV's own)**, More, Most | What the TV's player loads before starting and after running dry (More: 8 and 10 seconds; Most: 15 and 20): slower to start, dry less often. A 2017 TV adds a few seconds. |
+| *HLS through StremioK's service* | **Off**, Sources that need headers, All HLS sources | The service fetches it with the source's User-Agent, Referer and Cookie (the TV's player can't always send them): a step more to start. Hold OK on a source: once. |
 
 ## Source ranking
 
@@ -57,22 +58,22 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 | *Filters ›* | a page (below) | What's left out, or sent to the bottom. |
 | *When you press Play ›* | a page (below) | Whether the list shows, and what happens when a source doesn't start. |
 | The criteria, in order | ▲ / ▼ to move, OK to turn on or off | What orders the sources (see [The criteria](#the-criteria)). *Restore defaults* puts them back. |
-| *Addons* (Feed sources) | ▲ / ▼, OK to turn off | The addons that give sources, in the order they're asked (a file two offer is listed under the higher one). One turned off isn't asked. |
+| *Addons* (Feed sources) | ▲ / ▼, OK to turn off | The addons that give sources, in the order they're asked. One turned off isn't asked. |
 
 **Filters:**
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Sources the TV can't play* | **Shown**, Hidden | Shown: dimmed at the bottom. Hidden: torrents and links it can't open are left out (a line says how many); where-to-watch apps stay. |
-| *Movies' sizes* / *Series' sizes (an episode)* | *Smallest* (100 MB to 2 GB), *Largest* (2 GB to 80 GB), *Most per hour* (1 GB to 10 GB an hour); **no limits** | Sources outside a limit move to the bottom and are never picked on their own (see [Size limits](#size-limits)). |
+| *Movies' sizes* / *Series' sizes (an episode)* | *Smallest* (100 MB to 2 GB), *Largest* (2 GB to 80 GB), *Most per hour* (1 GB to 10 GB an hour); **no limits** | Sources outside a limit move to the bottom and are never picked on their own ([Size limits](#size-limits)). |
 | *Hide sources with these words* | **none**, your words, separated by commas | Sources with one in their name, description or file name (whole words, capitals or not: CAM, HDTS, a language) move to the bottom and are never picked on their own. |
 
 **When you press Play:**
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Skip the source list* | **Off**, On | On, *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source once the addons have answered, without the list (with nothing playable, it shows). The remote's ▶ Play key does this whichever you choose. |
-| *The next source if one doesn't start* | **On**, Off | A source the TV refuses, or that hasn't started after 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not for live channels, YouTube or USB files. |
+| *Skip the source list* | **Off**, On | On, *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source once the addons have answered (nothing playable: the list). The remote's ▶ Play key does this whichever you choose. |
+| *The next source if one doesn't start* | **On**, Off | A source the TV refuses, or not started after 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not live channels, YouTube or USB files. |
 
 ### Size limits
 
@@ -115,4 +116,4 @@ them.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Private viewing* | **Off**, On | On, what you play isn't recorded: see [Privacy](Privacy#private-viewing). It stays on until turned off; StremioK's name at the top shows as an outline. UP › *◐ Private* turns it on or off for what's playing. |
+| *Private viewing* | **Off**, On | On, what you play isn't recorded (see [Privacy](Privacy#private-viewing)) until turned off; StremioK's name shows in outline. UP › *◐ Private*: for what's playing. |

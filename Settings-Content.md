@@ -4,17 +4,16 @@
 
 ## Addons
 
-Adding, importing, ordering and managing addons is in the user guide's
-[Getting started](Guide-Getting-started#add-your-addons). Each addon shows its logo, or its initial when
-it has none or the logo can't be loaded.
+Adding, ordering and managing addons: the user guide's
+[Getting started](Guide-Getting-started#add-your-addons). Each shows its logo, or else its initial.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *+ Add addon* | a manifest link | Adds an addon (`https://…/manifest.json`, or a `stremio://` install link). Only v3 addons work. |
 | *Import addons from your Stremio account* | | Lists your Stremio account's addons to tick and import. |
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
-| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads it, switches it off (kept, not asked for anything) or on, removes it, shows a QR code of its link (with your tokens: for your own devices) or setup page, or moves it. Higher addons describe titles first. |
-| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon. Longer helps one that sleeps when unused (it fails the first time, then answers). |
+| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads, switches off (kept, not asked) or on, removes, shows a QR code of its link (with your tokens: your devices only) or setup page, or moves it. Higher addons describe titles first. |
+| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon. Longer helps one that sleeps when unused. |
 | *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
 
 ## AIOManager
@@ -37,7 +36,7 @@ sources that are only torrents; Stremio's can also convert a video the TV can't 
 |---------|---------|--------------|
 | *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with the Stremio app for computers (port 11470) or on its own; TorrServer's usual port is 8090. |
 | *Address* | its link, e.g. `http://192.168.0.10:11470` | *Test* says whether it answers. |
-| *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source gets to start before the next: finding people sharing it takes a while. |
+| *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source gets to start (finding people sharing it) before the next. |
 | *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted, before the next. The 2017 TV can't play what it converts. |
 
 ## Integrations
@@ -63,7 +62,8 @@ Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio)
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | All playlists and their TV guides downloaded again, as *Reload* does. |
-| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal listing its channels page by page is read (100 pages: about 1,400). *Whole portal*, up to 30,000: many minutes each *Reload* and *Auto-refresh*; a portal may slow down or block a MAC that asks so much. A portal's *Channel groups* read only those instead. |
+| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal's channel list is read (100 pages: about 1,400). *Whole portal* (up to 30,000): minutes each *Reload*, and a portal may block a MAC that asks so much. *Channel groups* read only those. |
+| *Stalker films and series* | **Kept 10 minutes**, Kept 5 minutes, Off | How long a portal's row, category or search is kept, so showing it again doesn't ask it. Off: asked each time. |
 
 ## YouTube
 
@@ -80,10 +80,9 @@ Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio)
 
 ## Streaming apps
 
-The apps a title's "where to watch" sources open. Most are found by name without being listed;
-list the one to use where the TV has several for a service. Your apps first (OK removes one),
-then this TV's apps to add (OK adds one; hidden system apps on request). App IDs differ between
-TV models, so the list comes from the TV itself. On the TV only.
+The apps a title's "where to watch" sources open. Most are found by name; list the one to use
+where the TV has several for a service. Your apps first (OK removes one), then this TV's apps
+to add (OK adds one; hidden system apps on request). On the TV only.
 
 ## USB drive
 

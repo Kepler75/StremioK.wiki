@@ -51,9 +51,10 @@
   request the player hands over, posted by the service (`/drm/license`, with the playlist's
   headers) and its answer given back. ClearKey (keys as `kid:key` pairs, JSON or a key server;
   the TV's player has none) plays in the page's own `<video>` through Shaka Player 5.3.3
-  (`js/vendor`, Apache 2.0), loaded the first time one plays; only then, everything else staying
-  with the TV's player. It goes without the channel's User-Agent, Referer or Cookie (a browser
-  can't send them). Another system or template: said so, not played. Not repacked by the service.
+  (`js/vendor`, Apache 2.0), loaded only for it, without the channel's User-Agent, Referer or
+  Cookie (a browser can't send them). A key server's manifest naming only other systems gets
+  ClearKey named beside them (else Shaka's error 6012). Another system or template: said so, not
+  played. Not repacked by the service.
 
 ## Xtream, Stalker and YouTube links
 
@@ -74,10 +75,10 @@
   (`get_ordered_list`, up to 42 from a position, 4 of the portal's pages at most), a series'
   seasons and episodes (by `movie_id`; a season that doesn't list its episodes, by `season_id`).
   What's read (a list from a position, a search, a series' seasons) is kept 10 minutes, the last
-  40 a portal, so a row or category shown again isn't asked again; *Reload* on the portal reads it
-  all again. A copy of one of your titles is found by searching the portal for its name (year within one).
-  A source is the service's `/stalker/play`, which asks `create_link` when the player opens it
-  and redirects there, so a link saved to resume stays good.
+  40 a portal (*Stalker films and series*: 5, or 0: `&keep=`), so a row shown again isn't asked
+  again; *Reload* reads it all again. A copy of one of your titles: a search for its name (year
+  within one). A source is the service's `/stalker/play`, which asks `create_link` as the player
+  opens it and redirects, so a link saved to resume stays good.
 - **A channel's own format:** the player's *Format* swaps one channel's `/live/…/123.ts` and
   `.m3u8`, kept by channel (the last 300).
 - **YouTube behind a link:** an Xtream channel's link (`…/live/user/pass/id.ext`) is looked at

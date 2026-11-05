@@ -104,12 +104,11 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 - **Limits:** these YouTube and SponsorBlock requests go through one gate: 6 at a time, 40
   waiting (more are told it's busy), at most 600 started a minute, identical ones sharing one
   download (up to 16 waiting on it), each given 30 seconds from start to finish (and 15 s of
-  silence). Answers are capped both downloaded (8 MB) and unpacked (10 MB), so a small gzip
-  can't expand into gigabytes. Resolving a page: at most 2 at a time, a few waiting, 30 fresh
+  silence). Answers are capped at 8 MB downloaded and 10 MB unpacked (no gzip bombs). Resolving a page: at most 2 at a time, a few waiting, 30 fresh
   a minute, kept 4 minutes. Lists: 60 fresh a minute, kept 10 minutes. SponsorBlock: 300 a
-  minute, kept an hour. A request StremioK gives up on (its screen left, the player closed)
-  drops the work still waiting for it, and a shared download nobody waits for any more is
-  stopped; a lookup already running finishes and is kept for the next ask.
+  minute, kept an hour. A request given up (screen left, player closed) drops its
+  waiting work and a shared download nobody else waits for; a lookup already running finishes
+  and is kept.
 
 ## USB drives and files
 
@@ -177,8 +176,17 @@ rule as downloads applies.
 AAC sound is cut mid-frame. If it is, it returns a relay link that passes the picture as it is
 and repacks the sound into whole frames, each with its own time. At most 4 relays at a time,
 each dropped after 5 minutes unused; playlists up to 1 MB and segments up to 32 MB, 20 seconds
-each. The channel's User-Agent and Referer are passed on, and the same host rule as downloads
-applies.
+each. The channel's User-Agent, Referer and Cookie are passed on, and the same host rule as
+downloads applies.
+
+**HLS through StremioK's service** (Settings › Playback › Seeking & buffering, or hold OK on a
+source › *Play through StremioK's service*): an HLS source opens the relay without the look
+(`&force=1&fix=0`), so every playlist and piece is fetched with its headers. *Sources that need
+headers*: those with their own User-Agent, Referer or Cookie; *All HLS sources*: any `.m3u8`.
+Not YouTube, DRM or USB files. A film's (`&film=1`) keeps every link it named (a live channel's
+keeps its last 400), relays its keys, init sections and encrypted pieces too, asks a byte range
+as one, and is dropped after 3 hours unused. If the service doesn't answer, the source plays as
+it is.
 
 Closed captions (CEA-608 in H.264, HEVC or MPEG-2 pictures) at a segment's start: the look reads
 the whole segment, up to 8 MB. Asked for (`&cc=CC1-en`; `&fix=0`: sound as it is), the relay adds
