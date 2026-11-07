@@ -12,6 +12,7 @@
 - [IPTV and radio](Guide-IPTV-and-radio)
 - [YouTube](Guide-YouTube)
 - [Your USB drive](Guide-Your-USB-drive)
+- [Your media server](Guide-Your-media-server)
 - [Trakt](Guide-Trakt)
 - [Other apps (where to watch)](Guide-Other-apps-where-to-watch)
 
@@ -38,6 +39,7 @@
 - [IPTV](Troubleshooting-IPTV)
 - [Trakt](Troubleshooting-Trakt)
 - [USB drive](Troubleshooting-USB-drive)
+- [Media servers](Troubleshooting-Media-servers)
 - [Other apps](Troubleshooting-Other-apps)
 - [Storage](Troubleshooting-Storage)
 - [Home bar preview](Troubleshooting-Home-bar-preview)
@@ -57,6 +59,7 @@
 - [Addons](Technical-Addons)
 - [Trakt](Technical-Trakt)
 - [USB drives](Technical-USB-drives)
+- [Media servers](Technical-Media-servers)
 - [Storage](Technical-Storage)
 - [Home bar preview](Technical-Home-bar-preview)
 - [YouTube](Technical-YouTube)

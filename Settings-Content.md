@@ -94,6 +94,14 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 | *Clear the USB index* | | Title pages stop offering the drive's files; Local still browses it. |
 | *Forget matches* | | Every video is matched again from its name, yours too. |
 
+## Media servers
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Add a Jellyfin or Emby server* | | Its address, then a user name and password, or Jellyfin's Quick Connect (see the [user guide](Guide-Your-media-server)). |
+| *Add a Plex server* | | A code to enter at plex.tv/link, then which of your account's servers. |
+| Each server | *Reload*, *Sign out and remove* | Its name, version and who's signed in. *Reload* reads its libraries again. |
+
 ## Import configuration file
 
 A link to a text file (up to 256 KB) with one addon link, playlist link or API key per line;
