@@ -60,3 +60,4 @@ moves up above it.
   chosen while paused or jumping changes once the video plays on (the TV can't switch then).
 - Your choice is remembered per title; a series' next episode takes the one made last in that
   series.
+- **Under TizenBrew** only a file's first audio track plays: see [Installing](Installing#tizenbrew-has-no-tv-player).

@@ -4,6 +4,7 @@
 
 | What you see | Why, and what to do |
 |--------------|---------------------|
+| Another audio track does nothing (TizenBrew) | It can't switch: see the [installation guide](Installing#tizenbrew-has-no-tv-player). |
 | The audio menu names your language, but you hear another | Some files need the audio reloaded for a switch to take effect. Set *Switching to it* to *Safe* (Settings › Playback › Audio). |
 | A switch didn't happen | Chosen while paused, it changes when you carry on. Otherwise choose the ticked track again. Diagnostics › Logs shows the tracks the TV listed, the one asked for and the one played. |
 | The 2017 TV freezes after switching audio and jumping | Its player can crash on a jump made right after another. *Safe, waits 10 seconds* is what it needed. |

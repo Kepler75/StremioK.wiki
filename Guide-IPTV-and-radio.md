@@ -61,7 +61,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **YouTube live** channels (`youtube.com`, `youtu.be` links) play too, as does an Xtream channel
   leading there.
 - **Choppy sound** on some channels is fixed on its own: the channel restarts ("Fixing this
-  channel's sound…").
+  channel's sound…"). Or choose for a channel yourself: Red › *Sound: straight from the server*
+  or *Sound: repacked by StremioK's service*, kept for that channel (not encrypted ones).
 - **Closed captions** in a channel's picture (CC1–CC4): Green lists *Closed captions (CC1)*;
   picking one restarts the channel with them. Ones in your
   default subtitle language turn on by themselves. HLS only: on Xtream, switch *Format* to HLS.

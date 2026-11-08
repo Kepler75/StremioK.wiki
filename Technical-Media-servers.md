@@ -8,11 +8,12 @@
   a link the player opens carries the sign-in as `ApiKey` or `api_key`. Quick Connect asks every 3
   seconds, for 10 minutes.
 - **Which titles it has:** read when a title page first needs it (films and series, their ids),
-  again after 30 minutes or a *Reload*.
+  again after 30 minutes or a *Reload*. Not read (too big or slow): a title is searched for by
+  name, taken only with the same IMDb or TMDB id.
 - **Rows:** each Movies or Shows library (`CollectionType`), by when it was added, 100 at a time;
   *Continue watching* (films) and *Next up* (a show's card, opening at that episode). A title with
   an IMDb id is a card with it (`tt…`); any other `jfm.<server>.<item>` or `jfs.<server>.<series>`.
-- **Sources:** each version of the file (`MediaSources`), from
+- **Sources:** each version of the file (`MediaSources`, else `PlaybackInfo`'s), from
   `/Videos/<item>/stream.<container>?static=true` (the file untouched); quality from the video's
   size; subtitle files next to it (`IsExternal`) as SRT; chapters when one is named.
 - **Seek pictures:** Jellyfin's `Trickplay` set nearest 320 wide; Emby's `/Videos/<item>/index.bif`

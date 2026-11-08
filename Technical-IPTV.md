@@ -139,12 +139,13 @@
   replace it, and the spinner and any error are for the channel chosen last. A channel number
   waits a second and a half for a second digit.
 - **Choppy sound:** some servers cut a channel's sound (AAC) into pieces that don't start at a
-  whole frame. Once an HLS channel plays, StremioK's service looks at the start of one of its
-  segments; when its sound is cut that way, the channel restarts through the service, which
-  repacks the sound (whole frames, each with its own time) and passes the picture as it is.
-  Remembered per channel link for two weeks. Not for encrypted streams or sound it can't read.
-  A look still under way stops when you switch channel or close the player, its downloads in the
-  service with it (zapping doesn't pile them up).
+  whole frame. Once a channel plays, StremioK's service looks at the start of one of its HLS
+  segments, or of a raw MPEG-TS stream; when its sound is cut that way, the channel restarts
+  through the service, which repacks it (see [Live relay](Technical-The-service#live-relay)).
+  Remembered per channel link for two weeks; yours (the audio menu) a year. Not for
+  encrypted streams or sound it can't read.
+  A look still under way stops when you switch channel or close the player, with its downloads
+  (zapping doesn't pile them up).
 - **Closed captions:** the same look says which caption channels (CC1–CC4) have text, and their
   language (English, Spanish, Portuguese) from its words; none yet: asked next time. On,
   the channel plays through the [relay](Technical-The-service#live-relay), as subtitle tracks. HLS only: a plain

@@ -51,6 +51,7 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 | Health | `/health` | "ok": the app waits for it before playing | nothing |
 | YouTube | `/yt`, `/ytinfo`, `/ytsubs`, `/ytsb`, `/ytlist` | A video's HLS master; its audio languages, end screen, cards and chapters; its captions as WebVTT; SponsorBlock sections and DeArrow; searches, channels and playlists | local address, no `Origin` |
 | USB drives | `/fslist`, `/fswalk`, `/fssub`, `/fshash`, `/fsfile` | A folder's listing; every video and subtitle file under a folder (the index); a subtitle file as UTF-8; a video's OpenSubtitles hash; a file served with ranges | + token or header |
+| Network folders | `/dav/list`, `/dav/walk`, `/dav/sub` | A folder's listing; every video and subtitle file under it; a subtitle file as UTF-8 | + token or header |
 | Downloads | `/fsdl/add`, `list`, `cancel`, `clear`, `space` | Downloads to a USB drive, and a drive's free space | + token or header |
 | Phone page | `/entry/open`, `poll`, `close` | Opens, polls and closes the one-time page | + token or header |
 | AIOManager | `/aiom/addons` | Reads an account's addons | + token or header |
@@ -128,6 +129,15 @@ Each endpoint's parameters are described at the top of `service/index.js`.
   A walk covers up to 5,000 folders and 20,000 files, 12 levels deep, and starts nothing new
   after 90 s.
 
+## Network folders
+
+- Requests go only to the folder's server, below its address; redirects are followed on the same
+  server only, and the host rule of downloads applies.
+- `/dav/list` reads one `PROPFIND` answer up to 2 MB within 20 s, 2,000 entries. `/dav/walk`
+  covers up to 2,000 folders and 20,000 files, 12 levels deep, 4 listings at once, one walk at a
+  time, and starts nothing new after 90 s. `/dav/sub` reads a subtitle file up to 5 MB, converted
+  as `/fssub` does.
+
 ## Downloads
 
 - One at a time, up to 50 in the list, into a `….part` file renamed when complete.
@@ -172,11 +182,11 @@ rule as downloads applies.
 
 ## Live relay
 
-`/live/open` looks at the start of one of a channel's segments (up to 1.5 MB) to see whether its
-AAC sound is cut mid-frame. If it is, it returns a relay link that passes the picture as it is
-and repacks the sound into whole frames, each with its own time. At most 4 relays at a time,
-each dropped after 5 minutes unused; playlists up to 1 MB and segments up to 32 MB, 20 seconds
-each. The channel's User-Agent, Referer and Cookie are passed on, and the same host rule as
+`/live/open` looks at the start of one of a channel's segments (up to 1.5 MB), or a raw stream's
+first 1 MB, for AAC sound cut mid-frame. If it is, it returns a relay link that
+passes the picture as it is and repacks the sound into whole frames, each with its own time (a
+raw stream as it comes, `/live/<id>/t`). At most 4 relays, each dropped after 5 minutes unused;
+playlists up to 1 MB and segments up to 32 MB, 20 seconds each. The channel's User-Agent, Referer and Cookie are passed on, and the same host rule as
 downloads applies.
 
 **HLS through StremioK's service** (Settings › Playback › Seeking & buffering, or hold OK on a

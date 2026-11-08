@@ -94,13 +94,20 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 | *Clear the USB index* | | Title pages stop offering the drive's files; Local still browses it. |
 | *Forget matches* | | Every video is matched again from its name, yours too. |
 
+## Network folders
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Add a network folder* | | A WebDAV folder's address, then its user name and password, if any (see the [user guide](Guide-A-network-folder-WebDAV)). |
+| Each folder | *Turn off* / *on*, *Index again*, *Remove* | Off: its sources set aside, its index kept. |
+
 ## Media servers
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Add a Jellyfin or Emby server* | | Its address, then a user name and password, or Jellyfin's Quick Connect (see the [user guide](Guide-Your-media-server)). |
 | *Add a Plex server* | | A code to enter at plex.tv/link, then which of your account's servers. |
-| Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-Your-media-server#what-you-get). |
+| Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-A-network-folder-WebDAV#what-you-get). |
 | *Wait for a server* | **Normal** (20 s), 45, 90, 180 seconds | Longer for a slow one (a Raspberry Pi). |
 
 ## Import configuration file

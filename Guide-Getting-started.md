@@ -106,3 +106,5 @@ where it came from.
   [IPTV and radio](Guide-IPTV-and-radio)).
 - **A USB drive:** plug it in and the Local tab appears (see
   [Your USB drive](Guide-Your-USB-drive)).
+- **A network folder** (Settings › Content › Network folders): a folder a NAS or computer shares
+  over WebDAV, in the Local tab too (see [A network folder](Guide-A-network-folder-WebDAV)).
