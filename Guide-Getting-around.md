@@ -44,7 +44,8 @@ rating*).
 
 A watched mark (from here, a title page or the player) ticks **every** card of that title on
 screen (✓). A series is ticked once every episode out so far is watched, marked whole or
-episode by episode; a new episode coming out takes the tick away.
+episode by episode; a new episode coming out takes the tick away. Settings › Appearance ›
+[*Watched titles*](Settings-Appearance) dims them, or hides them from rows.
 
 ## Typing, or sending from your phone
 

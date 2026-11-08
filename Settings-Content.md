@@ -62,7 +62,7 @@ Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio)
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | All playlists and their TV guides downloaded again, as *Reload* does. |
-| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal's channel list is read (100 pages: about 1,400). *Whole portal* (up to 30,000): minutes each *Reload*, and a portal may block a MAC that asks so much. *Channel groups* read only those. |
+| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal's channel list is read (100 pages: about 1,400). *Whole portal* (up to 30,000): minutes each *Reload*; a portal may block such a MAC. *Channel groups*: only those. |
 | *Stalker films and series* | **Kept 10 minutes**, Kept 5 minutes, Off | How long a portal's row, category or search is kept, so showing it again doesn't ask it. Off: asked each time. |
 
 ## YouTube
@@ -100,7 +100,8 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 |---------|---------|--------------|
 | *Add a Jellyfin or Emby server* | | Its address, then a user name and password, or Jellyfin's Quick Connect (see the [user guide](Guide-Your-media-server)). |
 | *Add a Plex server* | | A code to enter at plex.tv/link, then which of your account's servers. |
-| Each server | *Reload*, *Sign out and remove* | Its name, version and who's signed in. *Reload* reads its libraries again. |
+| Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-Your-media-server#what-you-get). |
+| *Wait for a server* | **Normal** (20 s), 45, 90, 180 seconds | Longer for a slow one (a Raspberry Pi). |
 
 ## Import configuration file
 

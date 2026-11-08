@@ -29,11 +29,14 @@ Settings › Content › **Media servers**:
   any other, the server's own details.
 - **Played as it is** (not converted), so it must be a format the TV plays; with its subtitle
   files, its named chapters ([as YouTube's](Guide-YouTube#while-a-youtube-video-plays)) and, where the server
-  made them (Jellyfin's *trickplay*, Plex's *video preview thumbnails*), pictures above the marker
-  as ◀ ▶ move it.
+  made them (Jellyfin's *trickplay*, Emby's and Plex's preview thumbnails), pictures above the
+  marker as ◀ ▶ move it.
 - **In step:** where you stopped and what you finished go back to the server (not during
   [private viewing](Privacy#private-viewing)), and a film or episode starts where you last
   stopped in any of its apps. Its intro and credits markers bring Skip Intro and Skip Credits.
+- **Its watched marks:** what the server has played is ticked here too (a show once all of it
+  is), read at launch and every 30 minutes. A mark made here since wins.
 
-OK on a server in Settings › Content › Media servers: *Reload* (its libraries read again) or
-*Sign out and remove* (for Plex, also remove StremioK from plex.tv's *Authorized devices*).
+OK on a server in Settings › Content › Media servers: *Turn off* (its rows, sources and marks set
+aside, still signed in; *Turn on* brings them back), *Reload* (its libraries read again) or *Sign
+out and remove* (for Plex, also remove StremioK from plex.tv's *Authorized devices*).
