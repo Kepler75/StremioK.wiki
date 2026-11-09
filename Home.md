@@ -31,6 +31,7 @@ How to use StremioK, task by task.
 - [A network folder (WebDAV)](Guide-A-network-folder-WebDAV)
 - [Your media server](Guide-Your-media-server)
 - [Trakt](Guide-Trakt)
+- [Your Stremio account](Guide-Your-Stremio-account)
 - [Other apps (where to watch)](Guide-Other-apps-where-to-watch)
 
 ## Settings reference
@@ -93,6 +94,7 @@ data](Privacy); for working on the code, the [developer guide](Developer-guide).
 - [IPTV](Technical-IPTV)
 - [Addons](Technical-Addons)
 - [Trakt](Technical-Trakt)
+- [Stremio account](Technical-Stremio-account)
 - [USB drives](Technical-USB-drives)
 - [Network folders](Technical-Network-folders)
 - [Media servers](Technical-Media-servers)

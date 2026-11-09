@@ -33,7 +33,8 @@ way can be combined with the others.
   already have are shown as such and can't be ticked; links StremioK can't use (an addon on
   the computer Stremio runs on) are left out. StremioK signs out of your account straight
   after reading the list: no password reaches the TV, nothing of the account is kept, and
-  your Stremio account isn't changed.
+  your Stremio account isn't changed. With your account [connected](Guide-Your-Stremio-account), its
+  sign-in is used instead.
 - **From AIOManager** (the sideloaded app or TizenBrew, through StremioK's service):
   *AIOManager* opens its own page.
   - *Address*: your AIOManager's. OK lists the public instances AIOManager names (ElfHosted,
@@ -102,6 +103,9 @@ where it came from.
 - **Trakt** (Settings › Content › Integrations › *Trakt account*): scan the QR code with your
   phone and confirm. Watched marks, Continue Watching and your watchlist then follow your Trakt
   account (see [Trakt](Guide-Trakt)).
+- **Your Stremio account** (Settings › Content › Integrations › *Stremio account*): Continue
+  Watching, watched marks and your Library sync with it (see
+  [Your Stremio account](Guide-Your-Stremio-account)).
 - **IPTV playlists** (Settings › Content › IPTV): your M3U links (see
   [IPTV and radio](Guide-IPTV-and-radio)).
 - **A USB drive:** plug it in and the Local tab appears (see

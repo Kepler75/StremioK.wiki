@@ -7,9 +7,10 @@
   `Authorization` (Jellyfin) or `X-Emby-Authorization` (Emby, under `/emby`, its paths per user);
   a link the player opens carries the sign-in as `ApiKey` or `api_key`. Quick Connect asks every 3
   seconds, for 10 minutes.
-- **Which titles it has:** read when a title page first needs it (films and series, their ids),
-  again after 30 minutes or a *Reload*. Not read (too big or slow): a title is searched for by
-  name, taken only with the same IMDb or TMDB id.
+- **Which titles it has** (Plex too): read when a title page first needs it (films and series,
+  their ids), 2,000 a request, 50,000 at most; again after 30 minutes or a *Reload*. Not all read
+  (too big, or a request timed out: asked again after 30 minutes): a title is also searched for
+  by name, taken only with the same IMDb or TMDB id.
 - **Rows:** each Movies or Shows library (`CollectionType`), by when it was added, 100 at a time;
   *Continue watching* (films) and *Next up* (a show's card, opening at that episode). A title with
   an IMDb id is a card with it (`tt…`); any other `jfm.<server>.<item>` or `jfs.<server>.<series>`.
