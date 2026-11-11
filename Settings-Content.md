@@ -111,6 +111,16 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 | Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-A-network-folder-WebDAV#what-you-get). |
 | *Wait for a server* | **Normal** (20 s), 45, 90, 180 seconds | Longer for a slow one (a Raspberry Pi). |
 
+## Nuvio plugins
+
+Only on 2017 and newer TVs, with the sideloaded app (2018–2020 ones: experimental). What they are and the risks: [Nuvio plugins](Nuvio-plugins).
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Nuvio plugins* | **Off**, On | On (after a warning): your plugins look for sources on title pages. |
+| *+ Add a repository* | its address | Downloads its list of plugins and their code. |
+| Each repository | *↻ Refresh*, *Remove*, each plugin On / **Off** | Gets its latest plugins, removes it, or turns one on or off. |
+
 ## Import configuration file
 
 A link to a text file (up to 256 KB) with one addon link, playlist link or API key per line;

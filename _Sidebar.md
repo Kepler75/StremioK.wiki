@@ -78,3 +78,4 @@
 - [Security policy](Security)
 - [Developer guide](Developer-guide)
 - [Translating](Translating)
+- [Nuvio plugins](Nuvio-plugins)

@@ -111,3 +111,4 @@ data](Privacy); for working on the code, the [developer guide](Developer-guide).
 - [Security policy](Security)
 - [Developer guide](Developer-guide)
 - [Translating](Translating)
+- [Nuvio plugins](Nuvio-plugins)
