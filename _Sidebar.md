@@ -77,3 +77,4 @@
 - [Privacy and data](Privacy)
 - [Security policy](Security)
 - [Developer guide](Developer-guide)
+- [Translating](Translating)

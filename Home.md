@@ -110,3 +110,4 @@ data](Privacy); for working on the code, the [developer guide](Developer-guide).
 - [Privacy and data](Privacy)
 - [Security policy](Security)
 - [Developer guide](Developer-guide)
+- [Translating](Translating)
