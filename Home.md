@@ -13,6 +13,7 @@ Everything about StremioK, a page per subject. [What changed in each version](ht
 - **USB drive:** [User guide: Your USB drive](Guide-Your-USB-drive), [Settings reference: Content](Settings-Content#usb-drive), [Troubleshooting: USB drive](Troubleshooting-USB-drive), [Technical reference: USB drives](Technical-USB-drives)
 - **Trakt:** [User guide: Trakt](Guide-Trakt), [Settings reference: Content](Settings-Content#integrations), [Troubleshooting: Trakt](Troubleshooting-Trakt), [Technical reference: Trakt](Technical-Trakt)
 - **Storage:** [Settings reference: Diagnostics](Settings-Diagnostics#storage), [Troubleshooting: Storage](Troubleshooting-Storage), [Technical reference: Storage](Technical-Storage), [Privacy and data](Privacy)
+- **Nuvio plugins:** [Nuvio plugins](Nuvio-plugins), [Settings reference: Content](Settings-Content#nuvio-plugins), [Troubleshooting: Nuvio plugins](Troubleshooting-Nuvio-plugins)
 
 ## User guide
 
@@ -72,6 +73,7 @@ What to do when something doesn't work. For how things are meant to work, see th
 - [USB drive](Troubleshooting-USB-drive)
 - [Network folders](Troubleshooting-Network-folders)
 - [Media servers](Troubleshooting-Media-servers)
+- [Nuvio plugins](Troubleshooting-Nuvio-plugins)
 - [Other apps](Troubleshooting-Other-apps)
 - [Storage](Troubleshooting-Storage)
 - [Home bar preview](Troubleshooting-Home-bar-preview)

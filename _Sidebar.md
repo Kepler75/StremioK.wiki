@@ -43,6 +43,7 @@
 - [USB drive](Troubleshooting-USB-drive)
 - [Network folders](Troubleshooting-Network-folders)
 - [Media servers](Troubleshooting-Media-servers)
+- [Nuvio plugins](Troubleshooting-Nuvio-plugins)
 - [Other apps](Troubleshooting-Other-apps)
 - [Storage](Troubleshooting-Storage)
 - [Home bar preview](Troubleshooting-Home-bar-preview)
