@@ -60,15 +60,14 @@ The time of day shows at the top right of the screen, while the progress bar is 
 On a live channel the number keys pick a channel instead (see [IPTV and radio](Guide-IPTV-and-radio)).
 A colored key's list closes with BACK or the same key again.
 
-**The stream info** (blue) shows the source (its addon, name, file name and size, the addon's
-description), what it is in short (4K · HEVC · HDR10 · Atmos · MKV), the video and audio as the
-player has them, the subtitles, quality, bandwidth, server (its name only), how it plays
-(straight from the server, through StremioK's service, or YouTube's service), the buffer and
-the position.
+**The stream info** (blue) shows the source (addon, name, file, size, description), what it is
+in short, the video and audio as the player has them, the subtitles, quality, bandwidth, server
+name, how it plays (from the server, through StremioK's service or YouTube's), the buffer and
+the position. A file's start is read too: its codec, HDR, what its Dolby Vision plays as here,
+and each track's own name (also in the colored keys' lists).
 
-While the progress bar shows, the right side sums up what's playing: resolution, video format,
-bit depth, HDR / Dolby Vision, audio, channels and file type (`4K · HEVC · 10-bit · HDR10 ·
-Atmos · 5.1 · MKV`).
+While the progress bar shows, its right side sums up what's playing (`4K · HEVC · 10-bit ·
+HDR10 · Atmos · 5.1 · MKV`).
 
 ## Skipping intros, recaps and credits
 

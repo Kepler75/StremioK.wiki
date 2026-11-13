@@ -44,8 +44,10 @@ the USB index* and *Forget matches*. The sideloaded app only.
 ## Subtitle files
 
 - Subtitle files next to a video are first in its subtitle menu: named like it (`Film.srt`,
-  `Film.en.srt`, `Film.forced.eng.srt`, the language from the name), or any in the folder when
-  it's the only video there. SRT, WebVTT, ASS / SSA.
+  `Film.en.srt`, `Film.forced.eng.srt`, the language from the name), with its episode number
+  (`Show 1x02.srt` for `Show.S01E02.mkv`), in a `Subs` or `Subtitles` folder beside it, or any in
+  the folder when it's the only video there. SRT, WebVTT, ASS / SSA (italics, bold and colors
+  kept), SAMI (`.smi`), MicroDVD, MPL2 and TMPlayer (`.sub`, `.txt` named like the video).
 - **Subtitle files of their own** (no video next to them: a season's `.srt` files) are matched
   to a movie or an episode by their names when the drive is indexed. Their language is the one
   their name says when StremioK knows it (`.en.srt`, `.spanish.srt`); otherwise *Unknown

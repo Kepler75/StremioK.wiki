@@ -51,7 +51,9 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 | Health | `/health` | "ok": the app waits for it before playing | nothing |
 | YouTube | `/yt`, `/ytinfo`, `/ytsubs`, `/ytsb`, `/ytlist` | A video's HLS master; its audio languages, end screen, cards and chapters; its captions as WebVTT; SponsorBlock sections and DeArrow; searches, channels and playlists | local address, no `Origin` |
 | USB drives | `/fslist`, `/fswalk`, `/fssub`, `/fshash`, `/fsfile` | A folder's listing; every video and subtitle file under a folder (the index); a subtitle file as UTF-8; a video's OpenSubtitles hash; a file served with ranges | + token or header |
-| Network folders | `/dav/list`, `/dav/walk`, `/dav/sub` | A folder's listing; every video and subtitle file under it; a subtitle file as UTF-8 | + token or header |
+| Network folders | `/dav/…`, `/smb/…`, `/dlna/…`: `list`, `walk`, `sub`, `mi`, `open`; `/smb/shares`, `/dlna/discover` | A folder's listing, index, subtitle file and details; a player's ticket; a server's shares; the media servers found | + token or header |
+| Network files | `/net/<ticket>/f` | A Digest, SMB or DLNA folder's file, for the player | its ticket |
+| USB backup | `/bak/write` (a POST), `/bak/read` | The backup or logs saved to a drive; the backup read back | + token, header or the guide ticket |
 | Downloads | `/fsdl/add`, `list`, `cancel`, `clear`, `space` | Downloads to a USB drive, and a drive's free space | + token or header |
 | Phone page | `/entry/open`, `poll`, `close` | Opens, polls and closes the one-time page | + token or header |
 | AIOManager | `/aiom/addons` | Reads an account's addons | + token or header |
@@ -59,6 +61,7 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 | Stalker | `/stalker/list`, `/stalker/link`, `/stalker/genres`, `/stalker/vod`, `/stalker/play` | A portal's channels as an M3U playlist; a channel's link to play; its genres; its films and series; a film's or episode's link, redirected to | + token or header (`play`: or the guide ticket) |
 | TV guide | `/epg/load`, `/epg/get` | Reads a playlist's guide for your channels; their programs | + token or header |
 | DRM | `/drm/license` (a POST) | Posts a Widevine channel's license request to its license server | + token or the guide ticket |
+| File details | `/live/mi`, `/fsmi`, `/dav/mi` | A video's header: codecs, HDR, tracks | + token or header |
 | Live relay | `/live/open`, then `/live/<id>/…` | Checks a channel's sound and captions; relays it repacked, captions as subtitles | open: + token or header |
 
 ## YouTube
@@ -120,8 +123,8 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 - A drive must be mounted (listed in `/proc/mounts`). Its free space is read with `df`, run
   directly with the drive as its argument, never through a shell, and without holding up the
   service.
-- `/fssub` reads subtitle files up to 5 MB: SRT and WebVTT as they are, ASS / SSA turned into
-  SRT, Windows-1252 and UTF-16 converted. `/fshash` reads a video's size and its first and last
+- `/fssub` reads subtitle files up to 5 MB, in their own encoding (UTF-8, UTF-16, Windows-1250,
+  -1251 or -1252), as text for the page to read. `/fshash` reads a video's size and its first and last
   64 KB. `/fsfile` serves a file with ranges, for the 2017 TV's player, which can't read past
   2 GB of a file straight from the drive.
 - Bounded: 12 file lookups at a time for the whole service, 4 listings at once, and one drive
@@ -136,7 +139,10 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 - `/dav/list` reads one `PROPFIND` answer up to 2 MB within 20 s, 2,000 entries. `/dav/walk`
   covers up to 2,000 folders and 20,000 files, 12 levels deep, 4 listings at once, one walk at a
   time, and starts nothing new after 90 s. `/dav/sub` reads a subtitle file up to 5 MB, converted
-  as `/fssub` does.
+  as `/fssub` does. SMB and DLNA: the same limits, 2 listings at once; SMB 4 connections, closed
+  2 minutes unused, 8 MB a message, 15 s a request; DLNA 8 MB an answer, 8 s each.
+- **USB backup:** only `StremioK/stremiok-backup.txt` and `StremioK/stremiok-logs-<date>.txt` on a
+  mounted drive, 1.5 MB, written to a `.part` file, flushed, then renamed.
 
 ## Downloads
 
@@ -197,6 +203,9 @@ Not YouTube, DRM or USB files. A film's (`&film=1`) keeps every link it named (a
 keeps its last 400), relays its keys, init sections and encrypted pieces too, asks a byte range
 as one, and is dropped after 3 hours unused. If the service doesn't answer, the source plays as
 it is.
+
+**File details** (`/live/mi`, `/fsmi`, `/dav/mi`): the playing source's header only (MKV, MP4),
+in byte ranges: 16 MB, 10 reads, 20 s at most, two at once; redirects as the file relay's.
 
 **Files through StremioK's service** (`/live/file`, `/live/<id>/f`): a non-HLS source needing
 headers the TV's player can't send (Origin, Accept, Accept-Language; any, under TizenBrew), or

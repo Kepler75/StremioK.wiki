@@ -33,8 +33,8 @@ browser don't show it: plugins need StremioK's own service.
 Plugins need a [TMDB key](Settings-Content#integrations) (Settings › Content › Integrations): they
 look titles up by their TMDB number.
 
-Their sources show on title pages with your addons' (*From: Nuvio plugins*), ranked with the
-rest, and placed like an addon in Settings › Playback › Source ranking (*Feed sources order*).
+Their sources show on title pages with your addons' (*From: Nuvio plugins*), within the time
+addons get (*Wait for addons*), ranked with the rest, and placed like an addon in Settings › Playback › Source ranking (*Feed sources order*).
 *↻ Refresh* gets a repository's latest plugins; StremioK never fetches them on its own. When
 nothing comes: [Troubleshooting](Troubleshooting-Nuvio-plugins).
 

@@ -30,6 +30,7 @@
 | *Edge* | **Drop shadow**, Outline, None | |
 | *Position* | Lower, **Bottom**, Raised, Higher | Lower is close to the screen's edge; Raised is above a widescreen film's black bars. |
 | *Font* | **the TV's**, Roboto, Atkinson Hyperlegible, Nunito, Cousine | |
+| *The file's colors* | **Off**, On | A file's own colors instead of *Color*. |
 
 ## Skipping
 
@@ -45,6 +46,7 @@
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump. FF / REW jump three steps; holding a direction speeds up. |
 | *Reconnect live channels* | Off, **A few times**, Keep trying | A channel that drops (lost, frozen or ended) opens again at the live edge: 3 times in 5 minutes, or with no limit, up to a minute apart (BACK stops it). Off: the player closes. |
 | *Buffer* | **Normal (the TV's own)**, More, Most | What the TV's player loads before starting and after running dry (More: 8 and 10 seconds; Most: 15 and 20): slower to start, dry less often. |
+| *Read the file's details* | **USB drives only**, All files, Off | Its codec, HDR and tracks, read from its start for Stream info. Links and network folders: a few requests more as it starts. |
 | *HLS through StremioK's service* | **Off**, Sources that need headers, All HLS sources | The service fetches it with the source's own headers (the TV's player can't always send them): a step more to start. Hold OK on a source: once. Files that need headers the player can't send always go through it. |
 
 ## Source ranking

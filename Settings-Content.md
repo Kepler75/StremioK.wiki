@@ -99,7 +99,7 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Add a network folder* | | A WebDAV folder's address, then its user name and password, if any (see the [user guide](Guide-A-network-folder-WebDAV)). |
+| *Add a network folder* | WebDAV, SMB share, DLNA server | Its address and sign-in, a share to pick, or a server found (see the [user guide](Guide-A-network-folder)). |
 | Each folder | *Turn off* / *on*, *Index again*, *Remove* | Off: its sources set aside, its index kept. |
 
 ## Media servers
@@ -108,7 +108,7 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 |---------|---------|--------------|
 | *Add a Jellyfin or Emby server* | | Its address, then a user name and password, or Jellyfin's Quick Connect (see the [user guide](Guide-Your-media-server)). |
 | *Add a Plex server* | | A code to enter at plex.tv/link, then which of your account's servers. |
-| Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-A-network-folder-WebDAV#what-you-get). |
+| Each server | *Turn off* / *on*, *Reload*, *Sign out and remove* | See the [user guide](Guide-A-network-folder#what-you-get). |
 | *Wait for a server* | **Normal** (20 s), 45, 90, 180 seconds | Longer for a slow one (a Raspberry Pi). |
 
 ## Nuvio plugins
@@ -123,13 +123,12 @@ Only on 2017 and newer TVs, with the sideloaded app (2018–2020 ones: experimen
 
 ## Import configuration file
 
-A link to a text file (up to 256 KB) with one addon link, playlist link or API key per line;
-`#` lines are ignored. From your phone: its link, or the file (chosen or pasted). What it has
-is listed to tick and import. See [Getting started](Guide-Getting-started#add-your-addons).
+A link to a text file (up to 1.5 MB) with one addon link, playlist link or API key per line;
+`#` lines are ignored. From your phone: its link, or the file (chosen or pasted); or a backup
+on a USB drive. What it has is listed to tick and import. See [Getting started](Guide-Getting-started#add-your-addons).
 
 ## Export configuration
 
-Your addons (in order), playlists and Stalker portals (names, guide links), API keys
-and settings (not your Trakt sign-in, history or progress), as a file your phone copies or
-downloads, to import later. It holds your passwords and keys: keep it private. Imported
-settings replace yours (StremioK restarts).
+Addons (in order), playlists, portals, API keys, settings and, if ticked, your history
+(progress, watched marks, Continue Watching), as a file for your phone, or saved to a USB drive
+(`StremioK/stremiok-backup.txt`). It holds passwords: keep it private. An import replaces yours (StremioK restarts).

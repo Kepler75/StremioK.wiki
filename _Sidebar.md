@@ -12,7 +12,7 @@
 - [IPTV and radio](Guide-IPTV-and-radio)
 - [YouTube](Guide-YouTube)
 - [Your USB drive](Guide-Your-USB-drive)
-- [A network folder (WebDAV)](Guide-A-network-folder-WebDAV)
+- [A network folder](Guide-A-network-folder)
 - [Your media server](Guide-Your-media-server)
 - [Trakt](Guide-Trakt)
 - [Your Stremio account](Guide-Your-Stremio-account)
@@ -29,6 +29,7 @@
 **Troubleshooting**
 
 - [Where to look](Troubleshooting-Where-to-look)
+- [Reporting a problem](Troubleshooting-Reporting-a-problem)
 - [Installing](Troubleshooting-Installing)
 - [Addons](Troubleshooting-Addons)
 - [No sources, or none that play](Troubleshooting-No-sources-or-none-that-play)

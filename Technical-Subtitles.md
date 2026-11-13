@@ -15,6 +15,11 @@
   choice you made for a title wins over both. The second subtitle is the first addon subtitle in
   its language, and isn't shown when it's the language already at the bottom; *Off* in the
   subtitle languages turns both off for that title.
+- **Formats:** SRT, WebVTT, ASS / SSA, SAMI, MicroDVD (23.976 frames a second unless its first
+  line says), MPL2 and TMPlayer, told by their content.
+- **Styling:** italics, bold, underline and colors (SRT tags; ASS styles and `{\i1}`-style
+  overrides) kept; no positions, karaoke or drawings. Overlapping lines show
+  together.
 - **WebVTT:** comments (`NOTE` blocks: some subtitle addons put the line their own banner
   overlaps there), `STYLE` and `REGION` blocks aren't shown; codes such as `&amp;` show as the
   characters they stand for.
@@ -22,8 +27,8 @@
   hold it back (shown when playback gets there; a jump in between drops it) but not show it
   sooner. A built-in track picked on its own at the start is picked once more after a few
   seconds of playback: the TV can take the first pick without showing its lines.
-- **Subtitle files on a USB drive:** SRT and WebVTT as they are, ASS / SSA turned into SRT, old
-  Windows-1252 and UTF-16 files read correctly. Those next to a playing USB video are there as
+- **Subtitle files on a USB drive:** read in their own encoding: UTF-8, UTF-16, or old Windows
+  ones told apart by their letters (Western, Central European, Cyrillic). Those next to a playing USB video are there as
   soon as playback starts (one that's your choice or language shows at once; the addons' join
   later without replacing it). For streams, a drive's subtitles come from its saved index (its
   files aren't read again), with a drive plugged in only; one already on the drive isn't offered

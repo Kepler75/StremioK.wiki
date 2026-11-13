@@ -63,7 +63,8 @@ way can be combined with the others.
   *Import N*. What you have already can't be ticked; a key replaces the
   one you have, so the list says so.
 - **A backup:** [*Export configuration*](Settings-Content#export-configuration) gives your phone
-  such a file, settings included.
+  such a file (or saves it to a USB drive), settings included, and your history and progress
+  if you tick them.
 
 **Where an addon came from** shows as a small letter badge after its name: **S** (purple)
 from your Stremio account, **A** (teal) added or kept by an AIOManager sync, **C** (gray) from
@@ -111,4 +112,4 @@ where it came from.
 - **A USB drive:** plug it in and the Local tab appears (see
   [Your USB drive](Guide-Your-USB-drive)).
 - **A network folder** (Settings › Content › Network folders): a folder a NAS or computer shares
-  over WebDAV, in the Local tab too (see [A network folder](Guide-A-network-folder-WebDAV)).
+  (WebDAV, SMB or DLNA), in the Local tab too (see [A network folder](Guide-A-network-folder)).

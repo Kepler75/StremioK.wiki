@@ -6,7 +6,7 @@ from a broken or hostile server can't fill the TV's memory (many answers kept to
 add up: the session caches are bounded by how many entries they keep, not by size): JSON answers (manifests, catalogs, streams, API
 answers) 2 MB, a title's details 4 MB (One Piece's episode list is 1.4 MB), subtitles and
 other text 5 MB, IPTV playlists 20 MB, HLS quality lists 512 KB, the configuration import
-256 KB. Answers are checked before use (a list must be a list; junk items are dropped) and
+1.5 MB. Answers are checked before use (a list must be a list; junk items are dropped) and
 capped: 1,000 titles a catalog page, 500 sources an addon, 300 subtitle tracks, 5,000
 episodes, 200 catalogs an addon, 30,000 channels a playlist. An addon that doesn't load says
 why in Settings › Content › Addons ("too large (over 2 MB)", "not an addon manifest", "timed out"…),
