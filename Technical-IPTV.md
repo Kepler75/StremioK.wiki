@@ -16,7 +16,8 @@
   like `The Book ThiefDrama / 2013 / 7.6`), else its title, looked up on TMDB (with your key,
   Spanish titles too), else Cinemeta (original titles only). One sure match (the same name, and
   the year when known) opens its page; anything else, a show included, opens Search.
-- **Size:** each playlist is downloaded up to 20 MB and keeps its first 30,000 channels. Big ones
+- **Size:** each playlist is downloaded up to 20 MB and keeps its first 30,000 channels
+  (*Largest playlist*: up to 100 MB, 150,000). Big ones
   are read in chunks, with a count ("Reading playlists… 12,000 channels"), so the remote stays
   responsive. Copies are saved in the TV's database.
 - **Duplicates:** a channel listed twice is shown once only when it's exactly the same (link,

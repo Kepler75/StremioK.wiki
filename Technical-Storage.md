@@ -5,6 +5,11 @@
 - **Two stores:** the settings storage (about 5 MB, shared by progress, watched marks and
   settings) and the TV's database (IndexedDB) for big copies: Home's saved rows, IPTV playlist
   copies, USB drive indexes, the Trakt history. Saving to the database doesn't hold StremioK up.
+- **Per profile or the TV's:** a profile's own keys (addons, settings, progress, history,
+  sign-ins) keep StremioK's usual names for the first profile and carry its slot for the others
+  (`stremiok.p2.progress`); the TV's (playlists and their copies, USB indexes, network folders,
+  plugins, API keys, the streaming server, Formats, Home's saved rows) are shared. With one
+  profile nothing is renamed. Switching starts StremioK again.
 - **When the settings storage is full,** what matters wins: saving progress, watched marks,
   settings, addons or playlists clears regenerable caches (saved Home rows, playlist copies, show
   info, saved manifests) until it fits; if it still can't be saved, you're told and it's in

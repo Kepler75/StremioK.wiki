@@ -108,4 +108,5 @@ Search (top menu) asks every addon catalog that can search.
 - Your last 5 searches are listed on the right (hold OK on one to remove it).
 - **▶ Play a link** (next to the field) plays a video's direct link (`https://…/film.mkv`, an
   HLS `….m3u8`, a YouTube video's page), typed or sent from your phone. It plays as it is,
-  and nothing about it is recorded (no progress, no Continue Watching).
+  and nothing about it is recorded (no progress, no Continue Watching). A YouTube playlist's
+  page opens as its videos. A YouTube page typed into Search itself opens too.

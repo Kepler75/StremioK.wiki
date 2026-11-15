@@ -4,6 +4,7 @@
 
 - [Getting started](Guide-Getting-started)
 - [Getting around](Guide-Getting-around)
+- [Profiles](Guide-Profiles)
 - [Finding something to watch](Guide-Finding-something-to-watch)
 - [Title pages](Guide-Title-pages)
 - [Choosing a source](Guide-Choosing-a-source)
@@ -25,6 +26,7 @@
 - [Appearance](Settings-Appearance)
 - [Home](Settings-Home)
 - [Diagnostics](Settings-Diagnostics)
+- [Profiles](Settings-Profiles)
 
 **Troubleshooting**
 
