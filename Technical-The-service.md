@@ -170,20 +170,20 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 ## The phone page
 
 The TV asks the service to open a page (`/entry/open?what=…`), polls it (`/entry/poll?t=…`) and
-closes it (`/entry/close?t=…`). At most 2 pages are open at a time (another closes the oldest)
-and 12 opened a minute. Each page has a random 128-bit code in its address, takes one entry (8 KB
-at most), and closes after 5 minutes, or 30 seconds without the TV polling it. Its port takes at
-most 8 connections, and each visit is given 20 seconds (10 s of silence). See
+closes it (`/entry/close?t=…`). At most 2 pages are open (another closes the oldest), 12 opened a
+minute. Each page has a random 128-bit code in its address, takes one entry (8 KB
+at most), and closes after 5 minutes, or 30 seconds without the TV polling it. Its port takes 8
+connections at most, 20 seconds each (10 s of silence). See
 [Typing, or sending from your phone](Guide-Getting-around#typing-or-sending-from-your-phone).
 
 ## AIOManager
 
 `/aiom/addons` reads an account's addons with AIOManager's Hydra API (`GET <address>/hydra/addons`,
 the API key sent as `X-API-Key`), up to 2 MB, within 20 seconds in all, and keeps at most 500.
-It follows up to 4 redirects on the same server only (HTTP to HTTPS allowed, never the other
-way): the key never goes anywhere else. One cancel stops the whole chain. It then registers StremioK (`POST <address>/hydra/register`, best effort),
-which is its card in AIOManager's Connections. Nothing else is written to AIOManager. It's done
-in the service because an instance only answers the web addresses it's set to. The same host
+It follows up to 4 redirects on the same server only (HTTP to HTTPS, not back): the key goes
+nowhere else. It then registers StremioK (`POST <address>/hydra/register`, best effort),
+which is its card in AIOManager's Connections. Nothing else is written to AIOManager. Done in
+the service: an instance answers only its own web addresses. The same host
 rule as downloads applies.
 
 ## Live relay
@@ -199,9 +199,9 @@ downloads applies.
 source › *Play through StremioK's service*): an HLS source opens the relay without the look
 (`&force=1&fix=0`), so every playlist and piece is fetched with its headers. *Sources that need
 headers*: those with their own User-Agent, Referer or Cookie; *All HLS sources*: any `.m3u8`.
-Not YouTube, DRM or USB files. A film's (`&film=1`) keeps every link it named (a live channel's
-keeps its last 400), relays its keys, init sections and encrypted pieces too, asks a byte range
-as one, and is dropped after 3 hours unused. If the service doesn't answer, the source plays as
+Not YouTube, DRM or USB files. A film's (`&film=1`) keeps every link it named (a live channel's,
+its last 400), relays keys, init sections and encrypted pieces, asks a byte range as one, and
+is dropped after 3 hours unused. If the service doesn't answer, the source plays as
 it is.
 
 **File details** (`/live/mi`, `/fsmi`, `/dav/mi`): the playing source's header only (MKV, MP4),
@@ -211,6 +211,9 @@ in byte ranges: 16 MB, 10 reads, 20 s at most, two at once; redirects as the fil
 headers the TV's player can't send (Origin, Accept, Accept-Language; any, under TizenBrew), or
 asked for by hold OK. Each request goes on with its headers and byte range; redirects into your
 home network follow *Local-network links from internet addons*.
+
+**Many subtitle tracks** (`&blank=1&keep=`): an MKV goes through the file relay as *Leave out
+other subtitle tracks* says, others' IDs made Void (nothing moves); your languages' kept.
 
 Closed captions (CEA-608 in H.264, HEVC or MPEG-2 pictures) at a segment's start: the look reads
 the whole segment, up to 8 MB. Asked for (`&cc=CC1-en`; `&fix=0`: sound as it is), the relay adds

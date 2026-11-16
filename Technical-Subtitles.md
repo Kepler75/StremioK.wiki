@@ -3,20 +3,20 @@
 # Subtitles
 
 - **Made for your file:** subtitle addons are told the playing file's name, size and
-  fingerprint (when the source gives them), as Stremio does. This is kept with Continue
-  Watching, so resuming asks the same way. For a matched USB video the fingerprint is the
+  fingerprint (when the source gives them), as Stremio does. Kept with Continue
+  Watching, so resuming asks the same. For a matched USB video the fingerprint is the
   OpenSubtitles hash of the file.
 - **Languages:** every language OpenSubtitles uses is known by its 2- and 3-letter codes and its
-  names. A file's own tracks are read whichever way the TV reports their language (`language` or
-  `track_lang`, even when its track details aren't clean JSON).
+  names. A file's own tracks' language is read however the TV reports it (`language`,
+  `track_lang`, or broken JSON).
 - **The order your language is looked for in:** an addon's, a subtitle file next to a USB video,
   a YouTube caption, or a track built into the video; only when none has it is the second
   choice looked for, in the same order (a track to download first, then a built-in one). A
   choice you made for a title wins over both. The second subtitle is the first addon subtitle in
   its language, and isn't shown when it's the language already at the bottom; *Off* in the
   subtitle languages turns both off for that title.
-- **Formats:** SRT, WebVTT, ASS / SSA, SAMI, MicroDVD (23.976 frames a second unless its first
-  line says), MPL2 and TMPlayer, told by their content.
+- **Formats:** SRT, WebVTT, ASS / SSA, SAMI, MicroDVD (23.976 fps unless stated), MPL2,
+  TMPlayer, by content.
 - **Styling:** italics, bold, underline and colors (SRT tags; ASS styles and `{\i1}`-style
   overrides) kept; no positions, karaoke or drawings. Overlapping lines show
   together.
@@ -27,6 +27,8 @@
   hold it back (shown when playback gets there; a jump in between drops it) but not show it
   sooner. A built-in track picked on its own at the start is picked once more after a few
   seconds of playback: the TV can take the first pick without showing its lines.
+- **Built-in tracks' names:** matched by language, skipping any the TV leaves out; plain
+  subtitles beat SDH.
 - **Subtitle files on a USB drive:** read in their own encoding: UTF-8, UTF-16, or old Windows
   ones told apart by their letters (Western, Central European, Cyrillic). Those next to a playing USB video are there as
   soon as playback starts (one that's your choice or language shows at once; the addons' join
