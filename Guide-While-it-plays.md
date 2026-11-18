@@ -40,7 +40,7 @@ without a key.
 - *Reload*: opened again (a live channel at the live edge, a video where it is).
 - *Sleep timer*: Off, 30, 60 or 90 minutes, then playback stops (the menu shows what's left).
 
-The time of day shows at the top right of the screen, while the progress bar is on screen.
+With the progress bar, the time of day shows at the top right, and when it ends (*Ends 21:47*).
 
 ## Keys while it plays
 

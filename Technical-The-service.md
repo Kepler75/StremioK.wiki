@@ -213,7 +213,7 @@ asked for by hold OK. Each request goes on with its headers and byte range; redi
 home network follow *Local-network links from internet addons*.
 
 **Many subtitle tracks** (`&blank=1&keep=`): an MKV goes through the file relay as *Leave out
-other subtitle tracks* says, others' IDs made Void (nothing moves); your languages' kept.
+other subtitle tracks* says, others' IDs Void, yours and your audio first, nothing moved.
 
 Closed captions (CEA-608 in H.264, HEVC or MPEG-2 pictures) at a segment's start: the look reads
 the whole segment, up to 8 MB. Asked for (`&cc=CC1-en`; `&fix=0`: sound as it is), the relay adds

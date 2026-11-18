@@ -9,9 +9,9 @@
 - **Languages:** every language OpenSubtitles uses is known by its 2- and 3-letter codes and its
   names. A file's own tracks' language is read however the TV reports it (`language`,
   `track_lang`, or broken JSON).
-- **The order your language is looked for in:** an addon's, a subtitle file next to a USB video,
-  a YouTube caption, or a track built into the video; only when none has it is the second
-  choice looked for, in the same order (a track to download first, then a built-in one). A
+- **The order your language is looked for in:** a track built into the video (on as soon as it
+  plays), an addon's (in their order; a source's own first), a USB drive's file, a YouTube
+  caption; only when none has it is the second choice looked for, in the same order. A
   choice you made for a title wins over both. The second subtitle is the first addon subtitle in
   its language, and isn't shown when it's the language already at the bottom; *Off* in the
   subtitle languages turns both off for that title.

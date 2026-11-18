@@ -20,8 +20,8 @@
 
 - Tracks are grouped by language ("en", "eng" and "English" are one), with regional tags such
   as `es-419` kept. Within a language: your addon order, each addon's best match first.
-- Your **default language** (Settings › Playback › Subtitles) turns one on by itself, from
-  wherever it is. When nothing is in it, your **second choice** is looked for the same way.
+- Your **default language** (Settings › Playback › Subtitles) turns one on by itself: the
+  file's own first, then an addon's. Nothing in it: your **second choice**, the same way.
 - **Green** (or *Subtitles* in the DOWN menu) picks a language, then a track. A slow one says so
   ("Loading subtitles… 8 s"): there's no need to pick it again. Your choice for a
   title, its timing included, is remembered (the last 50 titles). With *Only my languages* on
