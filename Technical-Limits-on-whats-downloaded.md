@@ -11,7 +11,7 @@ capped: 1,000 titles a catalog page, 500 sources an addon, 300 subtitle tracks, 
 episodes, 200 catalogs an addon, 30,000 channels a playlist. An addon that doesn't load says
 why in Settings › Content › Addons ("too large (over 2 MB)", "not an addon manifest", "timed out"…),
 with what the addon itself said when it refused (for example AIOStreams' "Invalid stream
-expression … Expected :" for a configuration it can't read); *Refresh* says it too.
+expression … Expected :" for a configuration it can't read); its ↻ says it too.
 
 A screen left for good (BACK out of a title page, Discover or Search, or Home from the menu)
 stops what it was still downloading — its details, ratings, cast, episode information, where

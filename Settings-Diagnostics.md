@@ -28,3 +28,9 @@ with its last steps. *Startup* shows how long this launch and the one before too
 
 The TV's apps with their IDs (hidden system apps on request). OK on one opens it: a check of
 which apps StremioK may launch from this install. On the TV only.
+
+## TV guide matches
+
+Once a TV guide is read: how many IPTV channels got a guide channel (with a program on now, or
+nothing on), and which got none and why: *unclear* (two countries' channels share its name), *not
+in its guide*, *no guide read*. *⇧ Send to your phone*: every channel and what it got, as a file.

@@ -13,7 +13,7 @@ Adding, ordering and managing addons: the user guide's
 | *Import addons from your Stremio account* | | Lists your Stremio account's addons to tick and import. |
 | *Import addons from Nuvio* | | The same for a Nuvio profile's addons (badged N). |
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
-| Each addon | *Refresh*, *Turn off* / *Turn on*, *Remove*, *Share*, *Configure*, ⇈ ▲ ▼ ⇊ | Reloads, switches off (kept, not asked) or on, removes, shows a QR code of its link (with your tokens: your devices only) or setup page, or moves it. Higher addons describe titles first. |
+| Each addon | ⇈ ▲ ▼ ⇊ ↻; OK: *Turn off* / *Turn on*, *Remove*, *Share*, *Configure* | ↻ reloads it; switches off (kept, not asked) or on, removes, shows its link's QR code (with your tokens: your devices only) or setup page. Higher addons describe titles first. |
 | *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon. Longer helps one that sleeps when unused. |
 | *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
 
@@ -57,16 +57,21 @@ sources that are only torrents; Stremio's can also convert a video the TV can't 
 
 Your M3U playlists: *Add playlist*, *Add Xtream account* (server, username, password; OK on
 it for *Format*: **MPEG-TS** or HLS), *Add Stalker portal* (its address and MAC address), ▲ / ▼ to order
-them, and OK on one for *Rename*, *Turn off* /
-*Turn on*, *Edit link*, *Guide link* (empty: the playlist's own TV guide), *Reload*, *Remove*.
-Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio).
+them, ↻ to download one again, and OK on one for *Rename*, *Turn off* /
+*Turn on*, *Edit link*, *Guide link* (empty: its own), *Channel groups*, *Remove*; Xtream:
+*Live TV only*, *Catch-up time*. Each says whether its guide was read. See [IPTV and radio](Guide-IPTV-and-radio).
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | Everything read again, as *Reload* does. |
-| *Largest playlist* | **20 MB**, 40, 60, 100 MB | It keeps 1,500 channels per MB. Above 20 MB an older TV may run out of memory. |
-| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal is read (100 pages: about 1,400). *Whole portal*: minutes each *Reload*; a portal may block such a MAC. *Channel groups*: only those. |
-| *Stalker films and series* | **Kept 10 minutes**, Kept 5 minutes, Off | How long a portal's row, category or search is kept before it's asked again. |
+| *Auto-refresh* | **Off**, Every hour, Every 3 hours, Every 6 hours, Every 12 hours | Everything read again, as ↻ does. |
+| *Largest playlist on the TV* | **20 MB**, 40, 60, 100 MB | What the TV holds: 1,500 channels per MB; above 20 MB an older TV may run short. The service reads up to 250 MB, sending what fits (*Channel groups*: only those). |
+| *Stalker channels* | **First 100 pages**, Whole portal | How much of a portal is read (100 pages: about 1,400). *Whole portal*: minutes each ↻; a portal may block such a MAC. *Channel groups*: only those. |
+| *Stalker films and series* | **Kept 10 minutes**, Kept 5 minutes, Off | How long a portal's row, category or search is kept. |
+| *Channel list ›* *Merge duplicate channels* | **Off**, On: each copy a source, On: the best copy at once | One tile per channel listed twice or more: copies as sources, best first, or the best at once (the next if it fails). |
+| *Channel list ›* *Countries first* | **None**, your list | These countries' groups (UK, US, DE… or names) first, in order. |
+| *Channel list ›* *Hide channels with these words* | **None**, your list | Left out when its name or group has one; adult words suggested. |
+| *TV guide ›* *Extra TV guides* | **None**, epgshare01's by country, a link | Up to 6, for channels your playlists' guides leave empty. |
+| *TV guide ›* *TV guide names* | **As written**, Also other forms | Other forms: "Canal Telefé (Argentina)" is Telefe; a tag like "ENT\|" is left out. |
 
 ## YouTube
 

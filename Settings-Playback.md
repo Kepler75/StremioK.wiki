@@ -8,7 +8,7 @@
 |---------|---------|--------------|
 | *Preferred language* | **Default (first track)**, a language | The audio track picked when there's one in it. |
 | *Second choice* | **none**, a language | Picked when there's none in the preferred language. |
-| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick picks the track before the video starts; Safe once playing, reloading the audio 6 seconds back (when Quick names your language but you hear another). Live streams always switch Safely. |
+| *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick: before the video starts; Safe: once playing, reloading the audio 6 seconds back (if Quick's language isn't what plays). Live streams: always Safe. |
 
 ## Subtitles
 
@@ -44,11 +44,17 @@
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump; FF / REW three steps; holding speeds up. |
-| *Reconnect live channels* | Off, **A few times**, Keep trying | A channel that drops opens again at the live edge: 3 times in 5 minutes, or always, up to a minute apart (BACK stops it). Off: it closes. |
 | *Buffer* | **Normal (the TV's own)**, More, Most | Loaded before starting and after running dry (More: 8 and 10 s; Most: 15 and 20): slower to start, dry less often. |
 | *Read the file's details* | **USB drives only**, All files, Off | Its codec, HDR and tracks, read from its start for Stream info. Links, network folders: more requests as it starts. |
 | *Leave out other subtitle tracks* | Always, More than 5, **After a jump**, Never | MKVs with many can stutter after jumps: through the service, your languages' only. |
 | *HLS through StremioK's service* | **Off**, Sources that need headers, All HLS sources | Fetched by the service with the source's own headers (the TV's player can't always send them): a step more to start. Hold OK on a source: once. |
+
+## Live TV
+
+| Setting | Choices | What it does |
+|---------|---------|--------------|
+| *Live TV behind the menus* | **Off**, On | BACK keeps a live channel playing behind Home. |
+| *Reconnect live channels* | Off, **A few times**, Keep trying | A channel that drops opens again at the live edge: 3 times in 5 minutes, or always, up to a minute apart (BACK stops it). Off: it closes. |
 
 ## Source ranking
 
@@ -68,8 +74,8 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Sources the TV can't play* | **Shown**, Hidden | Shown: dimmed at the bottom. Hidden: torrents and links it can't open are left out (a line says how many); where-to-watch apps stay. |
-| *Movies' sizes* / *Series' sizes (an episode)* | *Smallest* (100 MB to 2 GB), *Largest* (2 GB to 80 GB), *Most per hour* (1 GB to 10 GB an hour); **no limits** | Sources outside a limit move to the bottom and are never picked on their own ([Size limits](#size-limits)). |
-| *Hide sources with these words* | **none**, your words, separated by commas | Sources with one in their name, description or file name (whole words, capitals or not: CAM, HDTS, a language) move to the bottom and are never picked on their own. |
+| *Movies' sizes* / *Series' sizes (an episode)* | *Smallest* (100 MB to 2 GB), *Largest* (2 GB to 80 GB), *Most per hour* (1 GB to 10 GB an hour); **no limits** | Sources outside a limit move to the bottom, never picked on their own ([Size limits](#size-limits)). |
+| *Hide sources with these words* | **none**, your words, separated by commas | Sources with one in their name, description or file name (whole words, capitals or not: CAM, HDTS, a language) move to the bottom, never picked on their own. |
 
 **When you press Play:**
 

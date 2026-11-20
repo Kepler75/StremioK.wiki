@@ -14,7 +14,7 @@
 | 0–9 | The top menu's items (see below); in the player, the subtitles' [timing, position and size](Guide-While-it-plays#keys-while-it-plays); on a live channel, a [channel number](Guide-IPTV-and-radio). |
 | UP / DOWN in the player | The quick bar / the menu ([While it plays](Guide-While-it-plays)). |
 | Red / Green / Yellow / Blue in the player | Audio tracks / subtitles / sources / stream info. |
-| CH+ / CH− | The next / previous channel while one plays. |
+| CH+ / CH− | The next / previous channel while one plays (LEFT: the [channel list](Guide-IPTV-and-radio)). |
 | Guide | The Guide tab (instead of the TV's own guide). |
 
 **Number keys outside the player** (not while typing) pick the top menu's items, left to right:

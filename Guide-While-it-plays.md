@@ -97,5 +97,5 @@ HDR10 · Atmos · 5.1 · MKV`).
   place is saved (sent to Trakt too); coming back, it waits paused (OK plays on). A live
   channel plays on.
 - A stalled stream reloads at the same position; a live channel that drops reconnects (see
-  *Reconnect live channels* in [Settings](Settings-Playback#seeking--buffering)).
+  *Reconnect live channels* in [Settings](Settings-Playback#live-tv)).
   See [Troubleshooting](Troubleshooting-Playback) when it keeps happening.

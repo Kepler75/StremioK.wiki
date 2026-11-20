@@ -83,7 +83,7 @@ where it came from.
   describing shows from your files) answers before Cinemeta, move Cinemeta above it. The
   order of the addons that give sources is set separately, in Settings › Playback ›
   [Source ranking](Settings-Playback#source-ranking).
-- OK on an addon: *Refresh*, *Remove*, *Share* (a QR code of its link, to add it elsewhere: it
+- **↻** on an addon's row reads it again. OK on an addon: *Remove*, *Share* (a QR code of its link, to add it elsewhere: it
   carries any personal parts of the link, your tokens, so only show it to your own devices)
   and, for an addon with a setup page, *Configure* (a QR code of that page, to change its
   settings on your phone; adding the new link it gives you replaces the old one).
