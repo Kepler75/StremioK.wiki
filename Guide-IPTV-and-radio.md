@@ -2,6 +2,10 @@
 
 # IPTV and radio
 
+Much of what's here comes from [ediziks' fork](https://github.com/ediziks/StremioK): the channel
+list, live TV behind the menus, catch-up, the channel browser, guides by country and the fixes for
+big Xtream playlists. Thanks, ediziks!
+
 ## Your playlists
 
 Settings › Content › **IPTV** › *Add playlist*, or a configuration file. A playlist is named
@@ -22,6 +26,8 @@ counts, last download and any error (a failed refresh keeps the saved copy).
   up to 250 MB. Xtream: *Live TV only* drops its films and series.
 - **Tidier lists** (each off until set): *Merge duplicate channels* (one tile: each copy a
   source, the best quality first, or the best played at once and the next if it doesn't start), *Countries first* and *Hide channels with these words*.
+  Copies rank by what the TV measured once played (resolution, frame rate) ahead of their names,
+  and stay apart across countries, +1 channels and other-language feeds; backups go last.
   A playlist's divider lines ("-----", "#### UK ####") never show.
 - **Auto-refresh** (*Off* by default): every hour, 3, 6 or 12 hours, all playlists and their
   TV guides are downloaded again, as ↻ does, so a channel whose guide came late is back
@@ -48,7 +54,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 ## Watching
 
 - **★ Favorites:** hold OK on a channel card, then *Add to favorites*. They're a row of their
-  own, first on the IPTV tab (all of them, up to 300) and on the Guide tab.
+  own, first on the IPTV tab (all of them, up to 300) and on the Guide tab. **⟲ Recent**, after
+  them: the last 25 channels you played.
 - **IPTV** and **Radio** rows, a row per group; a channel's details name its playlist.
 - **Films in a playlist:** a file's link (`.mkv`, `.mp4`…, an Xtream `/movie/` or `/series/`
   one), or a DASH or HLS film, can be scrubbed through; Continue Watching doesn't keep it.
@@ -56,6 +63,9 @@ An Xtream account's films and series come with its channels, as do a Stalker por
   **Sports** tab.
 - **Guide only:** channels marked `tvg-type="guide"` show on the Guide tab
   alone; OK on a program finds that film in your addons (else Search).
+- **A copy that doesn't play right:** no start within 15 seconds, a picture without sound (after
+  its first audio track is tried), or sound without a picture: the channel's next copy (an Xtream
+  `.ts` link's `.m3u8` too), whatever *The next source* says; the last one's sound repacked.
 - **CH+ / CH−** switch through the row a channel came from; the one you stop on starts after a
   short pause; BACK lands on its card.
 - **The channel list:** LEFT while a channel plays (or *≡ Channels* on the quick bar). Your

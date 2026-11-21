@@ -14,7 +14,7 @@ Adding, ordering and managing addons: the user guide's
 | *Import addons from Nuvio* | | The same for a Nuvio profile's addons (badged N). |
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
 | Each addon | ⇈ ▲ ▼ ⇊ ↻; OK: *Turn off* / *Turn on*, *Remove*, *Share*, *Configure* | ↻ reloads it; switches off (kept, not asked) or on, removes, shows its link's QR code (with your tokens: your devices only) or setup page. Higher addons describe titles first. |
-| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | How long StremioK waits for an addon. Longer helps one that sleeps when unused. |
+| *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | Longer helps an addon that sleeps when unused. |
 | *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
 
 ## AIOManager
@@ -97,7 +97,7 @@ to add (OK adds one; hidden system apps on request). On the TV only.
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | Each drive | *Index again* | Its index: videos, how many are matched, when. |
-| *Match videos to titles* | **Off (not asked yet)**, On, Off | Whether file names are looked up with your search addons; asked the first time a folder has videos to match. |
+| *Match videos to titles* | **Off (not asked yet)**, On, Off | File names looked up with your search addons; asked the first time a folder has videos. |
 | *Show hidden files* | **Off**, On | Lists files starting with "." and the system folders. |
 | *Clear the USB index* | | Title pages stop offering the drive's files; Local still browses it. |
 | *Forget matches* | | Every video is matched again from its name, yours too. |

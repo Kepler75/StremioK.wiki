@@ -13,7 +13,7 @@
 | BACK | Back. On a main page (Home's tabs, Discover, Search, Settings) it goes to the top menu first (DOWN comes back to where you were); from the menu, to the page before, or *Exit StremioK?* on Home (OK exits, BACK stays). |
 | 0–9 | The top menu's items (see below); in the player, the subtitles' [timing, position and size](Guide-While-it-plays#keys-while-it-plays); on a live channel, a [channel number](Guide-IPTV-and-radio). |
 | UP / DOWN in the player | The quick bar / the menu ([While it plays](Guide-While-it-plays)). |
-| Red / Green / Yellow / Blue in the player | Audio tracks / subtitles / sources / stream info. |
+| Red / Green / Yellow / Blue in the player | Audio tracks / subtitles / sources / stream info (also the INFO key). |
 | CH+ / CH− | The next / previous channel while one plays (LEFT: the [channel list](Guide-IPTV-and-radio)). |
 | Guide | The Guide tab (instead of the TV's own guide). |
 

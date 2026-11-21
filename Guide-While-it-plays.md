@@ -21,7 +21,7 @@ without a key.
   playing, from that moment (see [Private viewing](Privacy#private-viewing)).
 - **Cast & more** (with a TMDB key): who's in it, with photos and roles, on a see-through strip
   over the video, which keeps playing. LEFT / RIGHT look through it; OK on a person shows
-  their movies and series, OK on one of those its Cast & more, and so on. BACK goes up a level
+  their movies and series (with the character they played, or their job), OK on one of those its Cast & more, and so on. BACK goes up a level
   at a time; UP or DOWN close it. **Hold OK on a title** there for the poster menu: *Add to /
   Remove from Continue Watching* and *Mark watched / unwatched* happen right away; *Details*
   stops playing (your place kept) and opens its page.
@@ -34,13 +34,14 @@ without a key.
 - *Video quality* (HLS streams: YouTube, and links to an `.m3u8`); it says so when a stream's
   qualities can't be read.
 - *Playback* (restart, rewind / forward).
+- *Speed*: 1×, or 2× and 4× without sound (the TV mutes them); under TizenBrew 0.5× to 2×. For this title; another source keeps it.
 - *Picture*: Fit, Zoom or Stretch, remembered (a live channel keeps its own).
 - *Format* (an Xtream channel): MPEG-TS or HLS, kept for that channel.
 - *Stream info*.
 - *Reload*: opened again (a live channel at the live edge, a video where it is).
 - *Sleep timer*: Off, 30, 60 or 90 minutes, then playback stops (the menu shows what's left).
 
-With the progress bar, the time of day shows at the top right, and when it ends (*Ends 21:47*).
+With the progress bar, the time of day shows at the top right, and when it ends (*Ends 21:47*, at the speed playing). [Player screen](Settings-Playback#player-screen) can show what's left instead (−42:10), and make BACK ask before leaving.
 
 ## Keys while it plays
 
@@ -52,7 +53,7 @@ With the progress bar, the time of day shows at the top right, and when it ends 
 | Red | The audio tracks (a YouTube video's: its audio languages). |
 | Green | The subtitle languages. |
 | Yellow | The sources (*Select source*). |
-| Blue | The stream info (see below). |
+| Blue or INFO | The stream info (see below). |
 | 1 / 2 / 3 | Subtitles 0.1 s earlier / back to the file's timing / 0.1 s later (kept for the title). |
 | 4 / 5 / 6 | Subtitle position: Lower / Bottom / Raised. |
 | 7 / 8 / 9 | Subtitle size: Medium / Large / Extra Large. |
@@ -61,7 +62,7 @@ On a live channel the number keys pick a channel instead (see [IPTV and radio](G
 A colored key's list closes with BACK or the same key again.
 
 **The stream info** (blue) shows the source (addon, name, file, size, description), what it is
-in short, the video and audio as the player has them, the subtitles, quality, bandwidth, server
+in short, the video and audio as the player has them, the subtitles, quality, bandwidth, bitrate (the player's, else the HLS quality's or the file's average), speed, server
 name, how it plays (from the server, through StremioK's service or YouTube's), the buffer and
 the position. A file's start is read too: its codec, HDR, what its Dolby Vision plays as here,
 and each track's own name (also in the colored keys' lists).
