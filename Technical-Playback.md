@@ -11,7 +11,9 @@
 - **Started means playing:** a source counts as started once its position has moved for a
   second; being opened isn't enough. A failure before that goes to the next source.
 - **Nothing playing after 45 seconds:** the next source, or, with none left, it stops and says
-  so (not while you've paused it).
+  so. A pause is neither that nor a stall: played on, it has its 45 seconds again.
+- **Opened but not moving:** reloaded once, then the next source (a torrent: after 3 reloads).
+  Until it moves, the place saved stays, and reloads and the next source open at it.
 - **Jumps after pauses:** after pauses, the TV's player sometimes jumps ahead at the next
   buffering, to where it would be had it never paused. A jump ahead you didn't ask for (more than
   the time that has passed) is taken back to where you were and noted in Diagnostics; the same
