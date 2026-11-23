@@ -15,7 +15,7 @@ Adding, ordering and managing addons: the user guide's
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
 | Each addon | ⇈ ▲ ▼ ⇊ ↻; OK: *Turn off* / *Turn on*, *Remove*, *Share*, *Configure* | ↻ reloads it; switches off (kept, not asked) or on, removes, shows its link's QR code (with your tokens: your devices only) or setup page. Higher addons describe titles first. |
 | *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | Longer helps an addon that sleeps when unused. |
-| *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your own network's addons and your playlists still can. See [Privacy](Privacy#your-home-network). |
+| *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your network's addons and playlists still can. See [Privacy](Privacy#your-home-network). |
 
 ## AIOManager
 
@@ -35,7 +35,7 @@ sources that are only torrents; Stremio's can also convert a video the TV can't 
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with the Stremio app for computers (port 11470) or on its own; TorrServer's usual port is 8090. |
+| *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with its app for computers (port 11470) or alone; TorrServer's usual port is 8090. |
 | *Address* | its link, e.g. `http://192.168.0.10:11470` | *Test* says whether it answers. |
 | *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source gets to start (finding people sharing it) before the next. |
 | *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted, before the next. The 2017 TV can't play what it converts. |

@@ -71,9 +71,10 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **The channel list:** LEFT while a channel plays (or *≡ Channels* on the quick bar). Your
   favorites, then each group; ←/→ the group, ↑/↓ the channel, with what's on now and next. OK
   watches it, and CH+ / CH− then go through that group.
-- **The channel browser** (Settings › Home › *IPTV tab*): the IPTV tab as groups, a
-  group's channels with what's on now, and the focused one's now and next. OK watches it, hold OK
-  for its menu.
+- **The channel browser** (Settings › Home › *IPTV tab*): the IPTV tab as groups (addons' TV
+  feeds last), a group's channels with what's on now, and the focused one's now and next. OK watches it, hold OK
+  for its menu. *With preview*: rest on a channel and it plays in the box below, with sound;
+  not while one plays behind the menus.
 - **Behind the menus** (Settings › Playback › Live TV, off by default): BACK keeps a channel playing
   behind Home. ▶ brings it back full screen, ■ stops it, CH+ / CH− change it; opening anything
   else stops it.
@@ -120,6 +121,6 @@ An Xtream account's films and series come with its channels, as do a Stalker por
   time. The details strip describes the focused program; OK on what's on now (or a row still *Loading…*) plays the channel
   (CH+ / CH− then go through the Guide's channels), on a later one shows its description. BACK,
   or a channel that stops, lands on the channel you ended on.
-- **Hold OK on a program** in the Guide tab: *▶ Watch now* (what's on now), *★ Add to / Remove
-  from favorites* (its channel), and *Find in your addons*: a film opens its page with your
-  sources, anything else Search.
+- **Hold OK on a program** in the Guide (or a channel on the IPTV tab): *▶ Watch now*, *★ Add to /
+  Remove from favorites*, and *Find in your addons*: a film opens its page with your sources,
+  anything else Search.

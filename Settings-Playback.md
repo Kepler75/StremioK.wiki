@@ -70,7 +70,7 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Played before first* | **On**, Off | Sources that played for this title (or, for a series, like its recent episodes') come first; Off, they rank like others. |
+| *Played before first* | **On**, Off | Sources that played for this title (or, for a series, like its recent episodes') come first. |
 | *Filters ›* | a page (below) | What's left out, or sent to the bottom. |
 | *When you press Play ›* | a page (below) | Whether the list shows, and what happens when a source doesn't start. |
 | The criteria, in order | ▲ / ▼ to move, OK to turn on or off | What orders the sources (see [The criteria](#the-criteria)). *Restore defaults* puts them back. |
@@ -89,7 +89,7 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Skip the source list* | **Off**, On | On: *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source once the addons answer (none playable: the list). The remote's ▶ Play key always does. |
-| *The next source if one doesn't start* | **On**, Off | A source the TV refuses, or not started after 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not live channels, YouTube or USB files. |
+| *The next source if one doesn't start* | **On**, Off | A source refused, or not started in 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not live channels, YouTube or USB files. |
 
 ### Size limits
 
@@ -132,4 +132,4 @@ them.
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Private viewing* | **Off**, On | On, what you play isn't recorded (see [Privacy](Privacy#private-viewing)) until turned off; StremioK's name shows in outline. UP › *◐ Private*: for what's playing. |
+| *Private viewing* | **Off**, On | On, what you play isn't recorded (see [Privacy](Privacy#private-viewing)); StremioK's name shows in outline. UP › *◐ Private*: for what's playing. |
