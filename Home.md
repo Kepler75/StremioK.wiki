@@ -46,7 +46,7 @@ Settings (**Settings ⚙**, at the end of the top menu, or **0** on the remote) 
 [Diagnostics](Settings-Diagnostics). Each opens a page of its sections. BACK goes up a level, onto the
 row you came from. Where a setting asks for a link or text, **▣ From your phone** sends it
 from your phone (see the [user guide](Guide-Getting-around#typing-or-sending-from-your-phone)).
-In a list you order, ▲ / ▼ move an item one place and ⇈ / ⇊ move it to the top or bottom.
+Ordering a list: see [Lists you put in order](Guide-Getting-around#lists-you-put-in-order).
 
 - [Content](Settings-Content)
 - [Playback](Settings-Playback)

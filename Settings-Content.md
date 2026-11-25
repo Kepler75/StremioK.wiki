@@ -13,9 +13,9 @@ Adding, ordering and managing addons: the user guide's
 | *Import addons from your Stremio account* | | Lists your Stremio account's addons to tick and import. |
 | *Import addons from Nuvio* | | The same for a Nuvio profile's addons (badged N). |
 | *AIOManager* | | Its own page: see [AIOManager](#aiomanager). |
-| Each addon | ⇈ ▲ ▼ ⇊ ↻; OK: *Turn off* / *Turn on*, *Remove*, *Share*, *Configure* | ↻ reloads it; switches off (kept, not asked) or on, removes, shows its link's QR code (with your tokens: your devices only) or setup page. Higher addons describe titles first. |
+| Each addon | ⇈ ▲ ▼ ⇊ ↻; OK: *Turn off* / *Turn on*, *Remove*, *Share*, *Configure* | ↻ reloads it. *Share*: its link's QR code (with your tokens: your devices only). Higher addons describe titles first. |
 | *Wait for addons* | **Normal** (12 s; sources 15, search 25), 20, 30, 45, 60 seconds | Longer helps an addon that sleeps when unused. |
-| *Local-network links from internet addons* | **Blocked**, Allowed | Blocked, internet addons can't point links into your home network; your network's addons and playlists still can. See [Privacy](Privacy#your-home-network). |
+| *Local-network links from internet addons* | **Blocked**, Allowed | Blocked: internet addons can't link into your home network; yours still can ([Privacy](Privacy#your-home-network)). |
 
 ## AIOManager
 
@@ -38,7 +38,7 @@ sources that are only torrents; Stremio's can also convert a video the TV can't 
 | *Server* | **Off**, Stremio server, TorrServer | The one you run. Stremio's comes with its app for computers (port 11470) or alone; TorrServer's usual port is 8090. |
 | *Address* | its link, e.g. `http://192.168.0.10:11470` | *Test* says whether it answers. |
 | *Wait for a torrent to start* | 45 seconds, 1, **2**, 3, 5 minutes | How long a torrent source gets to start (finding people sharing it) before the next. |
-| *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted, before the next. The 2017 TV can't play what it converts. |
+| *Convert videos the TV can't play* | **Off**, On | Stremio's server only: a source that doesn't start is tried once more, converted. The 2017 TV can't play what it converts. |
 
 ## Integrations
 

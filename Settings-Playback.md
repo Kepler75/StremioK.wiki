@@ -45,16 +45,18 @@
 |---------|---------|--------------|
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump; FF / REW three steps; holding speeds up. |
 | *Buffer* | **Normal (the TV's own)**, More, Most | Loaded before starting and after running dry (More: 8 and 10 s; Most: 15 and 20): slower to start, dry less often. |
-| *Read the file's details* | **USB drives only**, All files, Off | Its codec, HDR and tracks, for Stream info. Links, network folders: more requests at start. |
+| *Read the file's details* | **USB drives only**, All files, Off | Codec, HDR, tracks: Stream info. Links, network folders: more requests. |
 | *Leave out other subtitle tracks* | Always, More than 5, **After a jump**, Never | MKVs with many can stutter after jumps: through the service, your languages' only (none: all stay). |
-| *HLS through StremioK's service* | **Off**, Sources that need headers, All HLS sources | Fetched by the service with the source's headers, which the player can't always send. Hold OK on a source: once. |
+| *HLS through StremioK's service* | Off, **Sources that need headers**, All HLS sources | The service sends headers the player can't. Hold OK on a source: once. |
 
 ## Player screen
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *BACK while a video plays* | **Leave at once**, Press twice | Twice: the first BACK asks; a second within 3 s leaves. |
-| *Time shown* | **The length, and when it ends**, What's left, Both | What's left: −42:10 on the bar. |
+| *BACK while a video plays* | **Leave at once**, Press twice, Hide the progress bar, or leave | Twice: the first asks; again within 3 s leaves. The bar: showing, only hidden (not while loading). |
+| *Time shown* | **The length, and when it ends**, What's left, Both, Just the time of day | What's left: −42:10 on the bar. |
+| *Progress bar on screen* | **4 seconds**, 8 seconds, Always | |
+| *Clock on screen* | **With the progress bar**, 8 seconds, Always | Time of day, top right. |
 
 ## Live TV
 
@@ -82,13 +84,13 @@ for what's left out and what *▶ Play* does. Their rows sum up what's set.
 |---------|---------|--------------|
 | *Sources the TV can't play* | **Shown**, Hidden | Shown: dimmed at the bottom. Hidden: left out (a line says how many); where-to-watch apps stay. |
 | *Movies' sizes* / *Series' sizes (an episode)* | *Smallest* (100 MB to 2 GB), *Largest* (2 GB to 80 GB), *Most per hour* (1 GB to 10 GB an hour); **no limits** | Sources outside a limit move to the bottom, never picked on their own ([Size limits](#size-limits)). |
-| *Hide sources with these words* | **none**, your words, separated by commas | Sources with one in their name, description or file name (whole words, capitals or not: CAM, HDTS, a language) move to the bottom, never picked on their own. |
+| *Hide sources with these words* | **none**, your words, separated by commas | Sources with one in their name, description or file name (whole words: CAM, HDTS, a language) move to the bottom, never picked on their own. |
 
 **When you press Play:**
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Skip the source list* | **Off**, On | On: *▶ Play* on a movie, OK on an episode and *▶ Play SxEx* play the top source once the addons answer (none playable: the list). The remote's ▶ Play key always does. |
+| *Skip the source list* | **Off**, On | On: *▶ Play*, OK on an episode and *▶ Play SxEx* play the top source once the addons answer (none playable: the list). The remote's ▶ Play key always does. |
 | *The next source if one doesn't start* | **On**, Off | A source refused, or not started in 45 seconds, gives way to the next (up to 3 more); Off: back to the list. Not live channels, YouTube or USB files. |
 
 ### Size limits
