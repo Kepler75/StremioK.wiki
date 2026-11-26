@@ -10,6 +10,9 @@
 
 - **Started means playing:** a source counts as started once its position has moved for a
   second; being opened isn't enough. A failure before that goes to the next source.
+- **A dead link:** while the player opens a file on the internet, StremioK's service checks its
+  link ([link check](Technical-The-service#live-relay)); an HTTP error or a web page instead of a
+  video ends that source's start at once, said why, and the next source is tried.
 - **Nothing playing after 45 seconds:** the next source, or, with none left, it stops and says
   so. A pause is neither that nor a stall: played on, it has its 45 seconds again.
 - **Opened but not moving:** reloaded once, then the next source (a torrent: after 3 reloads).
