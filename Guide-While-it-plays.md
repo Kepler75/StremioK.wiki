@@ -63,7 +63,7 @@ On a live channel the number keys pick a channel instead (see [IPTV and radio](G
 A colored key's list closes with BACK or the same key again.
 
 **The stream info** (blue) shows the source (addon, name, file, size, description), what it is
-in short, the video and audio as the player has them, the subtitles, quality, bandwidth, bitrate (the player's, else the HLS quality's or the file's average), speed, server
+in short, the video and audio as the player has them, the subtitles, quality, bandwidth, bitrate (the player's, else the HLS quality's or the file's average; 2017–2018 TVs' players say 128 kbps for any video), speed, server
 name, how it plays (from the server, through StremioK's service or YouTube's), the buffer and
 the position. A file's start is read too: its codec, HDR, what its Dolby Vision plays as here,
 and each track's own name (also in the colored keys' lists).

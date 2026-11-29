@@ -54,6 +54,7 @@ Ordering a list: see [Lists you put in order](Guide-Getting-around#lists-you-put
 - [Home](Settings-Home)
 - [Diagnostics](Settings-Diagnostics)
 - [Profiles](Settings-Profiles)
+- [About](Settings-About)
 
 ## Troubleshooting
 

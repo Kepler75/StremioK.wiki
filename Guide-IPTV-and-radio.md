@@ -78,7 +78,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **Behind the menus** (Settings › Playback › Live TV, off by default): BACK keeps a channel playing
   behind Home. ▶ brings it back full screen, ■ stops it, CH+ / CH− change it; opening anything
   else stops it.
-- **A channel's number:** type its position in that row (7, or 1 then 2 for 12).
+- **A channel's number** (full screen): its playlist's, else its place; OK
+  goes now. **0** alone or **PRE-CH**: the last channel.
 - Live streams show **● LIVE**: no seeking or resume.
 - **DRM channels:** Widevine and PlayReady play if the playlist's license server licenses the TV;
   ClearKey with its keys or key server, through Shaka Player ([only what you're entitled

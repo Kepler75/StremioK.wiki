@@ -13,7 +13,7 @@
   plays), an addon's (in their order; a source's own first), a USB drive's file, a YouTube
   caption; only when none has it is the second choice looked for, in the same order. A
   choice you made for a title wins over both. The second subtitle is the first addon subtitle in
-  its language, and isn't shown when it's the language already at the bottom; *Off* in the
+  its language (none: the MKV's own text track, its text read by the file relay: /live/<id>/cues), and isn't shown when it's the language already at the bottom; *Off* in the
   subtitle languages turns both off for that title.
 - **Formats:** SRT, WebVTT, ASS / SSA, SAMI, MicroDVD (23.976 fps unless stated), MPL2,
   TMPlayer, by content.
@@ -30,7 +30,8 @@
 - **Built-in tracks' names:** matched by language, skipping any the TV leaves out; plain
   subtitles beat SDH.
 - **Subtitle files on a USB drive:** read in their own encoding: UTF-8, UTF-16, or old Windows
-  ones told apart by their letters (Western, Central European, Cyrillic). Those next to a playing USB video are there as
+  ones told apart by their letters (Western, Central European, Cyrillic, Greek, Turkish, Hebrew,
+  Arabic); an addon's file read with lost letters is read again that way (TextDecoder). Those next to a playing USB video are there as
   soon as playback starts (one that's your choice or language shows at once; the addons' join
   later without replacing it). For streams, a drive's subtitles come from its saved index (its
   files aren't read again), with a drive plugged in only; one already on the drive isn't offered

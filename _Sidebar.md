@@ -27,6 +27,7 @@
 - [Home](Settings-Home)
 - [Diagnostics](Settings-Diagnostics)
 - [Profiles](Settings-Profiles)
+- [About](Settings-About)
 
 **Troubleshooting**
 

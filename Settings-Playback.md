@@ -59,6 +59,7 @@ Variants (*Spanish (Latin America)*, *English (UK)*…), here and in Audio: thei
 | *Time shown* | **The length, and when it ends**, What's left, Both, Just the time of day | What's left: −42:10 on the bar. |
 | *Progress bar on screen* | **4 seconds**, 8 seconds, Always | |
 | *Clock on screen* | **With the progress bar**, 8 seconds, Always | Time of day, top right. |
+| *While paused* | **The progress bar**, The title's details too | Logo, episode, synopsis, time left |
 
 ## Live TV
 

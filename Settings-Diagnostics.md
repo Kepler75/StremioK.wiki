@@ -3,7 +3,7 @@
 # Diagnostics
 
 The Diagnostics page also says how StremioK was installed (sideloaded `.wgt` or TizenBrew) and
-whether its YouTube service is running. Nothing in Diagnostics leaves the TV.
+whether its YouTube service is running. Nothing here leaves the TV.
 
 ## Logs
 
@@ -23,6 +23,10 @@ with its last steps. *Startup* shows how long this launch and the one before too
 | *TV storage* | | What StremioK keeps, item by item, with sizes (its saved TV guides too), and the TV's free disk space. |
 | *Tidy up the TV's database* | | Gives back the space of old versions the TV hasn't cleared out. |
 | *Clear saved copies* | | Deletes copies that can be made again (Home rows, playlists, TV guides, Xtream lists, the USB index). |
+
+## Speed test
+
+Ten seconds of Cloudflare downloads: the speed, and how big a film or episode plays well.
 
 ## Installed apps
 

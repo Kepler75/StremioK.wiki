@@ -69,7 +69,7 @@ nothing in it isn't shown, its title neither.
 
 ## Discover
 
-Discover (after the tabs) browses any catalog in full: pick a **type**, a **catalog** and,
+Discover (after the tabs, or a Home row's **See all ›**) browses any catalog in full: pick a **type**, a **catalog** and,
 where the catalog offers one, a **genre** or **year**; the next page loads as you scroll. It
 reopens where you left it, unless your addons changed meanwhile.
 

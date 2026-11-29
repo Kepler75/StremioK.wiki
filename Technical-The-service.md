@@ -125,8 +125,8 @@ Each endpoint's parameters are described at the top of `service/index.js`.
 - A drive must be mounted (listed in `/proc/mounts`). Its free space is read with `df`, run
   directly with the drive as its argument, never through a shell, and without holding up the
   service.
-- `/fssub` reads subtitle files up to 5 MB, in their own encoding (UTF-8, UTF-16, Windows-1250,
-  -1251 or -1252), as text for the page to read. `/fshash` reads a video's size and its first and last
+- `/fssub` reads subtitle files up to 5 MB, in their own encoding (UTF-8, UTF-16, Windows-1250
+  to -1256), as text for the page to read. `/fshash` reads a video's size and its first and last
   64 KB. `/fsfile` serves a file with ranges, for the 2017 TV's player, which can't read past
   2 GB of a file straight from the drive.
 - Bounded: 12 file lookups at a time for the whole service, 4 listings at once, and one drive

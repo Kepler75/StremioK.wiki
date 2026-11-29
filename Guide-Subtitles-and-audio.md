@@ -28,7 +28,7 @@
   (Settings › Playback › Subtitles), it lists just yours; *Other languages* at the end has the
   rest.
 - **A second subtitle** (Settings › Playback › Subtitles; *Off* by default): a second language at
-  the top of the screen (English below, Spanish above, say), with the same style and timing. Green › *Second subtitle* changes it while something plays.
+  the top of the screen, same style and timing (Green › *Second subtitle* while playing). None from an addon: the MKV's own, through StremioK's service.
 - **Skip lines with** (Settings › Playback › Subtitles): lines with one of your words aren't
   shown, from any track: `OPENSUBTITLES` (the site's ads), `.SRT` (a line that's just a file
   name).
@@ -60,4 +60,5 @@ moves up above it.
   chosen while paused or jumping changes once the video plays on (the TV can't switch then).
 - Your choice is remembered per title; a series' next episode takes the one made last in that
   series.
+- **Audio delay** (end of that list, MKVs; ◀ ▶): ±500 ms, per title, via StremioK's service.
 - **Under TizenBrew** only a file's first audio track plays: see [Installing](Installing#tizenbrew-has-no-tv-player).
