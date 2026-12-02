@@ -56,6 +56,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **★ Favorites:** hold OK on a channel card, then *Add to favorites*. They're a row of their
   own, first on the IPTV tab (all of them, up to 300) and on the Guide tab. **🕘 Recent**, after
   them: the last 25 channels you played.
+- **Your addons' channels** work the same way: favorites, the channel list, CH+ / CH−, and
+  hidden words.
 - **IPTV** and **Radio** rows, a row per group; a channel's details name its playlist.
 - **Films in a playlist:** a file's link (`.mkv`, `.mp4`…, an Xtream `/movie/` or `/series/`
   one), or a DASH or HLS film, can be scrubbed through; Continue Watching doesn't keep it.

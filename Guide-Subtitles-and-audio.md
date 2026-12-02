@@ -29,6 +29,7 @@
   rest.
 - **A second subtitle** (Settings › Playback › Subtitles; *Off* by default): a second language at
   the top of the screen, same style and timing (Green › *Second subtitle* while playing). None from an addon: the MKV's own, through StremioK's service.
+  A language with several copies (in the file, next to it, an addon's): pick one there.
 - **Skip lines with** (Settings › Playback › Subtitles): lines with one of your words aren't
   shown, from any track: `OPENSUBTITLES` (the site's ads), `.SRT` (a line that's just a file
   name).
@@ -61,4 +62,6 @@ moves up above it.
 - Your choice is remembered per title; a series' next episode takes the one made last in that
   series.
 - **Audio delay** (end of that list, MKVs; ◀ ▶): ±500 ms, per title, via StremioK's service.
+- **An audio file next to a share's MKV** (SMB: `Film.eng.ac3` or `.eac3` beside `Film.mkv`)
+  is one more track, *Next to the file*.
 - **Under TizenBrew** only a file's first audio track plays: see [Installing](Installing#tizenbrew-has-no-tv-player).
