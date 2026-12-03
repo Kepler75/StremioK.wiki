@@ -46,9 +46,11 @@ Variants (*Spanish (Latin America)*, *English (UK)*…), here and in Audio: thei
 | Setting | Choices | What it does |
 |---------|---------|--------------|
 | *Seek step* | 5, **10**, 15, 30 seconds | How far LEFT / RIGHT jump; FF / REW three steps; holding speeds up. |
-| *Buffer* | **Normal (the TV's own)**, More, Most | Loaded before starting and after running dry (More: 8 and 10 s; Most: 15 and 20): slower to start, dry less often. |
+| *Buffer* | Fastest (1 s), Fast (2 s), **Normal (the TV's own)**, More, Most | Loaded before starting and after running dry (More: 8 and 10 s; Most: 15 and 20): slower to start, dry less often. Fast, Fastest: sooner after a jump, on a fast connection. |
+| *After a long pause* | Buffer while paused, Play straight on, **Reload at the same place** | Paused 20 s or more. Buffer: loads while paused once you're back (any key), plays when ready. Straight on: no reload. |
+| *After a long pause, go back* | **Off**, 1, 2, 3, 5, 10 s | Plays from a little before where it paused. |
 | *Read the file's details* | **USB drives only**, All files, Off | Codec, HDR, tracks: Stream info. Links, network folders: more requests. |
-| *Leave out other subtitle tracks* | Always, More than 5 (**2017–18 TVs**), **After a jump**, Never | MKVs with many can stutter: through the service, your languages' only (none: the first). |
+| *Leave out other subtitle tracks* | Always, More than 5 (**2017–18 TVs**), After a jump, **Never** | MKVs with many can stutter: through the service, your languages' only (none: the first). |
 | *HLS through StremioK's service* | Off, **Sources that need headers**, All HLS sources | The service sends headers the player can't. Hold OK on a source: once. |
 
 ## Player screen

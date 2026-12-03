@@ -62,6 +62,6 @@ moves up above it.
 - Your choice is remembered per title; a series' next episode takes the one made last in that
   series.
 - **Audio delay** (end of that list, MKVs; ◀ ▶): ±500 ms, per title, via StremioK's service.
-- **An audio file next to a share's MKV** (SMB: `Film.eng.ac3` or `.eac3` beside `Film.mkv`)
-  is one more track, *Next to the file*.
+- **An audio file next to an MKV** (`Film.eng.ac3`, `.eac3` or `.aac` beside `Film.mkv`, on a USB
+  drive or a network folder) is one more track, *Next to the file*.
 - **Under TizenBrew** only a file's first audio track plays: see [Installing](Installing#tizenbrew-has-no-tv-player).

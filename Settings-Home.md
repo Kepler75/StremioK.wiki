@@ -4,7 +4,7 @@
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Start on* | **Watching** (Continue Watching), any Home tab, Last IPTV / Guide channel | The tab StremioK opens on (the Guide once its guide is read; Watching for a hidden tab), or the last channel. |
+| *Start on* | **Watching** (Continue Watching), any Home tab, Last IPTV / Guide channel | The tab StremioK opens on (the Guide once its guide is read; Watching for a hidden tab), or the last channel (addons' too). |
 | *IPTV tab*, *Sports tab*, *Radio tab* | **Rows**, Channel browser, with preview | A browser: groups, channels, now and next; preview: the focused one plays in a box. |
 | *Sports and Radio* | **Own tabs**, inside IPTV | Inside: TV, Sports, Radio. |
 | *Titles in a Home row* | **30**, 50, 100, 200, Unlimited | Per Home row. More load slower; *Unlimited*: an addon may refuse. ★ Favorites shows all. |

@@ -57,7 +57,7 @@ An Xtream account's films and series come with its channels, as do a Stalker por
   own, first on the IPTV tab (all of them, up to 300) and on the Guide tab. **🕘 Recent**, after
   them: the last 25 channels you played.
 - **Your addons' channels** work the same way: favorites, the channel list, CH+ / CH−, and
-  hidden words.
+  hidden words. Their programs come from your *Extra TV guides*, matched by name (or `tvg-id`).
 - **IPTV** and **Radio** rows, a row per group; a channel's details name its playlist.
 - **Films in a playlist:** a file's link (`.mkv`, `.mp4`…, an Xtream `/movie/` or `/series/`
   one), or a DASH or HLS film, can be scrubbed through; Continue Watching doesn't keep it.
@@ -104,7 +104,7 @@ An Xtream account's films and series come with its channels, as do a Stalker por
   Turkish FOX, never the American). A name two countries' channels share takes neither. One
   without a logo in its playlist gets the guide's.
 - **Extra TV guides** (Settings › Content › IPTV › TV guide, none until added): epgshare01's free guides by
-  country, or any guide's link, read for the channels your playlists' guides leave empty.
+  country, or any guide's link, read for your addons' channels and those your playlists' guides leave empty.
 - ***TV guide names*** › *Also other forms*: for guides that write "Canal Telefé (Argentina)", and
   playlists that tag names ("ENT| Pasiones").
 - **Which channel got which:** Settings › Diagnostics › TV guide matches.
