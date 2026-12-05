@@ -54,7 +54,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 ## Watching
 
 - **★ Favorites:** hold OK on a channel card, then *Add to favorites*. They're a row of their
-  own, first on the IPTV tab (all of them, up to 300) and on the Guide tab. **🕘 Recent**, after
+  own, first on the IPTV tab (up to 300) and on the Guide tab; hold OK on one › *Move in
+  favorites* to order them. **🕘 Recent**, after
   them: the last 25 channels you played.
 - **Your addons' channels** work the same way: favorites, the channel list, CH+ / CH−, and
   hidden words. Their programs come from your *Extra TV guides*, matched by name (or `tvg-id`).

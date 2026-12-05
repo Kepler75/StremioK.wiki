@@ -31,4 +31,5 @@ certificate only, for that folder. A new one is asked about again.
 - **Not:** downloads to it, or the file hash subtitle addons use to find ones made for it.
 
 OK on a folder in Settings › Content › Network folders: *Turn off* (its sources set aside, its
-index kept; *Turn on* brings them back), *Index again*, or *Remove*.
+index kept; *Turn on* brings them back), *Index again*, *Edit address and sign-in* (a new
+address: *Index again* after), *Rename*, or *Remove*.
