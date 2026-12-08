@@ -76,8 +76,9 @@ HDR10 · Atmos · 5.1 · MKV`).
 - **Skip Intro**, **Skip Recap** and **Skip Preview** appear when StremioK knows where they are
   (from [TheIntroDB](https://theintrodb.org), [SkipDB](https://skipdb.tv) and
   [IntroDB](https://introdb.app); for anime, also [AniSkip](https://aniskip.com)). OK skips.
-  With *Skipping* set to a countdown (Settings › Playback › Skipping), it skips on its own
-  (*Skip Intro · 5*), with **Cancel** to keep watching; the countdown waits while you're paused.
+  A recap then an intro: **Skip Recap + Intro**.
+  With *Skipping* set to a countdown (Settings › Playback › Skipping), it skips on its own,
+  with **Cancel**; it waits while you're paused.
 - **Skip Credits → Next** appears at the credits; without known credits, in the last 10
   seconds. With *Next episode* set to a countdown, *Next episode · 10* plays it at zero, with
   **Watch Credits** to stay.

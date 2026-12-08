@@ -9,8 +9,8 @@ whether its YouTube service is running. Nothing here leaves the TV.
 
 The last 200 problems since StremioK started (failed downloads, playback and script errors,
 storage full), newest first, with keys, tokens and passwords masked; *Clear log*; *Send to
-your phone* (a text file of the logs and *Startup*, oldest first, with StremioK's version, how
-it's installed and the TV's model and Tizen version, to attach to a report). When
+your phone* (a text file of the logs and *Startup*, oldest first, to attach to a report), or
+saved to a USB drive or a network folder (SMB or WebDAV). When
 StremioK closed without being exited (a crash, or the TV closing it), the next launch says so,
 with its last steps. *Startup* shows how long this launch and the one before took. See
 [Troubleshooting](Troubleshooting-Where-to-look).
