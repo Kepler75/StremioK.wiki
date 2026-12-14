@@ -50,8 +50,9 @@ pick by hand on a trailer isn't remembered.
 **ⓘ Cast & more** (with a TMDB key) shows the people (cast and crew, directors or creators
 first), the collection a film belongs to (in release order) and "More like this". On an
 episode's page: its director and writers, its cast and guest stars, then the show's creators.
-Without a TMDB key, the people the title's addon names are shown by name (no photos), and OK
-on one searches for them.
+Without a TMDB key, the people the title's addon names are shown by name (no photos). OK on
+one opens their page from Wikipedia: portrait, biography and their films and series (from
+Wikidata), with a card at the end to search for the name.
 
 Selecting a person opens their page: their films and series, best known first, up to 60 each,
 without appearances as themselves (talk shows, documentaries, archive footage). **Hold OK on a

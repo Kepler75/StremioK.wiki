@@ -28,6 +28,12 @@ with its last steps. *Startup* shows how long this launch and the one before too
 
 Ten seconds of Cloudflare downloads: the speed, and how big a film or episode plays well.
 
+## Multiview test
+
+How many videos this TV plays at once: public test videos (Mux, Apple) in one box, then 2, 3
+and 4, about 15 seconds each, going on while every box plays: box 1 on the TV's own player, else
+extra players only. Any key stops it. On the TV only.
+
 ## Installed apps
 
 The TV's apps with their IDs (hidden system apps on request). OK on one opens it: a check of

@@ -18,7 +18,8 @@ per genre. Its own TV guide isn't read: set one with *Guide link*. Each shows it
 counts, last download and any error (a failed refresh keeps the saved copy).
 
 - **▲ / ▼** set the order: a channel in two playlists comes from the first, and rows follow
-  the order. **↻** downloads one again.
+  the order. **↻** downloads one again; all: hold OK on an IPTV channel › *↻ Reload
+  playlists* (or the channel browser's last entry).
 - OK on one: *Rename*, *Turn off* / *Turn on* (off: its channels hidden, its copy kept), *Edit
   link*, *Guide link*, *Channel groups*, *Remove*.
 - **A big playlist:** *Channel groups* keeps the groups you tick (or *▣ From phone*: tick them

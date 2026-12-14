@@ -21,6 +21,6 @@
 
 | Setting | Choices | What it does |
 |---------|---------|--------------|
-| *Dim the screen after* | **Off**, 5, 10, 20, 30 minutes | No key, no video playing; any key wakes it. |
+| *Dim the screen after* | **Off**, 5, 10, 20, 30 minutes | No key, no video playing; any key, or turning the TV on, wakes it. |
 | *Dim to* | 50%, **70%**, 90% darker, Black | |
 | *Move still parts of the screen* | **Off**, On (OLED TVs) | Everything moves 2 px a minute. |
