@@ -5,7 +5,8 @@
 ## Where subtitles come from
 
 - **Your subtitle addons** (SRT / VTT), told which file is playing, so OpenSubtitles can put
-  the ones timed for that exact release first.
+  the ones timed for that exact release first. A zipped file is unpacked by StremioK's service;
+  from a season's ZIP, the playing episode's file.
 - **The source's own:** some stream addons send subtitle files with each source; they're listed
   first, "with this source".
 - **Tracks built into the file** (MKV and the like), and a live channel's
@@ -30,6 +31,9 @@
 - **A second subtitle** (Settings › Playback › Subtitles; *Off* by default): a second language at
   the top of the screen, same style and timing (Green › *Second subtitle* while playing). None from an addon: the MKV's own, through StremioK's service.
   A language with several copies (in the file, next to it, an addon's): pick one there.
+- **After a jump back** (Settings › Playback › Subtitles; *As they are* by default): watching
+  without subtitles, *Show them for that bit* turns your language's on after a jump back, until
+  you're back where you were.
 - **Skip lines with** (Settings › Playback › Subtitles): lines with one of your words aren't
   shown, from any track: `OPENSUBTITLES` (the site's ads), `.SRT` (a line that's just a file
   name).
@@ -45,7 +49,7 @@
 
 ## Look
 
-Size, color, background, edge, position and font are in Settings › Playback › Subtitles › *Appearance* (keys
+Size, color, background, edge, position, font and bold are in Settings › Playback › Subtitles › *Appearance* (keys
 4–9 change position and size while playing). While the progress bar is on screen, the line
 moves up above it.
 
@@ -62,6 +66,17 @@ moves up above it.
 - Your choice is remembered per title; a series' next episode takes the one made last in that
   series.
 - **Audio delay** (end of that list, MKVs; ◀ ▶): ±500 ms, per title, via StremioK's service.
+- **DTS on TVs from 2018 on** (Settings › Playback › Audio › *Convert DTS on the TV*): Samsung's
+  newer TVs play no DTS. An MKV whose sound is DTS (no other track in your language) is opened
+  again through StremioK's service, which converts the DTS on the TV itself: stereo PCM (the
+  default), AC-3, or *AC-3 5.1* for a soundbar or receiver on HDMI ARC. The player's tags say
+  *DTS → PCM (converted on the TV)*. Only the DTS core is used (DTS-HD's extras left out); a
+  768 kb/s DTS leaves PCM at 22 kHz (AC-3 sounds better) and turns AC-3 5.1 into stereo AC-3. If
+  it fails or the TV is too slow, you're told and the next source plays. Internet MKV links, SMB
+  shares and media servers; not USB drives, WebDAV folders or TizenBrew.
+- **DTS tracks the TV leaves out** of its list are added to *Audio track* from the file, marked
+  *DTS → PCM (converted on the TV)*. When your language's track is one of them, it's chosen and
+  converted by itself.
 - **An audio file next to an MKV** (`Film.eng.ac3`, `.eac3` or `.aac` beside `Film.mkv`, on a USB
   drive or a network folder) is one more track, *Next to the file*.
 - **Under TizenBrew** only a file's first audio track plays: see [Installing](Installing#tizenbrew-has-no-tv-player).

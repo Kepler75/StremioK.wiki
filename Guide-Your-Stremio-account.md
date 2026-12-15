@@ -8,7 +8,7 @@ up where the other left off.
 
 - **From the account:** what you left part-way is in Continue Watching (a show at its episode);
   what you watched is marked watched; your Library is a **Stremio Library** row on Movies and
-  Series.
+  Series. A title in it (or your Nuvio Library) has a yellow ribbon on its poster.
 - **To the account:** where you stopped, watched and not watched, the next episode queued,
   *Remove* from Continue Watching, and *+ Stremio Library* on a title page (or hold OK on a
   poster).

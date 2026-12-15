@@ -26,7 +26,7 @@ counts, last download and any error (a failed refresh keeps the saved copy).
   there); StremioK's service reads one
   up to 250 MB. Xtream: *Live TV only* drops its films and series.
 - **Tidier lists** (each off until set): *Merge duplicate channels* (one tile: each copy a
-  source, the best quality first, or the best played at once and the next if it doesn't start), *Countries first* and *Hide channels with these words*.
+  source, the best quality first, or the best played at once and the next if it doesn't start), *Countries first*, *Hide channels with these words* and *Channels with no TV guide* › *Hide* (once the guide is read; favorites stay).
   Copies rank by what the TV measured once played (resolution, frame rate) ahead of their names,
   and stay apart across countries, +1 channels and other-language feeds; backups go last.
   A playlist's divider lines ("-----", "#### UK ####") never show.
@@ -77,7 +77,7 @@ An Xtream account's films and series come with its channels, as do a Stalker por
   watches it, and CH+ / CH− then go through that group.
 - **The channel browser** (Settings › Home › *IPTV tab*): the IPTV tab as groups (addons' TV
   feeds last), a group's channels with what's on now, and the focused one's now and next. In the
-  channels, the groups fold to a strip for room. OK watches it, hold OK for its menu. *With preview*: rest on a channel and it plays in the box below, with sound;
+  channels, the groups fold to a strip for room; RIGHT on a channel shows the next group. OK watches it, hold OK for its menu. *With preview*: rest on a channel and it plays in the box below, with sound;
   not while one plays behind the menus.
 - **Behind the menus** (Settings › Playback › Live TV, off by default): BACK keeps a channel playing
   behind Home. ▶ brings it back full screen, ■ stops it, CH+ / CH− change it; opening anything
@@ -112,7 +112,8 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **Which channel got which:** Settings › Diagnostics › TV guide matches.
 - **Catch-up** (a channel whose playlist offers it: an Xtream account's, a Stalker portal's): programs shown
   already, within its days, are marked ↺ on the Guide tab and in a channel's schedule; OK plays one
-  as a recording. Hold OK on what's on now: *⏮ From the start*. An Xtream account's *Catch-up
+  as a recording. Hold OK on what's on now: *⏮ From the start*. *When a catch-up recording ends*
+  (Settings › Content › IPTV): back where it was picked, or the channel live. An Xtream account's *Catch-up
   time* (OK on it) sets its server's time zone, when its own is wrong.
 - **Channel cards** show what's on now and how far along it is; Home's details strip adds its
   description and what's next.

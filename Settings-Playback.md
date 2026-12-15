@@ -9,6 +9,7 @@
 | *Preferred language* | **Default (first track)**, a language | The audio track picked when there's one in it. |
 | *Second choice* | **none**, a language | Picked when there's none in the preferred language. |
 | *Switching to it* | **Quick (no wait)**, Safe: waits 3, 6 or 10 seconds | Quick: before the video starts; Safe: once playing, reloading 6 seconds back. Live streams: always Safe. |
+| *Convert DTS on the TV* | **PCM (stereo)**, AC-3 (stereo, 192 kb/s), AC-3 5.1 (448 kb/s), Off | TVs from 2018 on (not shown on the 2017 TV, which plays DTS): an MKV whose sound is DTS is converted on the TV by StremioK's service. A streaming server that converts is used instead. Not under TizenBrew. See the [user guide](Guide-Subtitles-and-audio#audio). |
 
 ## Subtitles
 

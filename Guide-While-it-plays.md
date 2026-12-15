@@ -18,8 +18,8 @@ where it applies. It goes round and closes after 5 seconds without a key.
   video keeps playing.
 - **◐ Private: Off / On** (not for trailers or live channels): private viewing for what's
   playing, from that moment (see [Private viewing](Privacy#private-viewing)).
-- **≡ Episodes** (a series): the season playing: pictures, ✓ or how far in. ◀ ▶ episode,
-  ▲ ▼ season; OK resumes it, hold OK: *Play from the start*, *Mark watched*.
+- **≡ Episodes** (a series): the season playing: pictures, ✓ or how far in. ◀ ▶ episode (past
+  the last, the next season), ▲ ▼ season; OK resumes it, hold OK: *Play from the start*, *Mark watched*.
 - **Cast & more** (with a TMDB key): who's in it, with photos and roles, on a see-through strip
   over the video, which keeps playing. LEFT / RIGHT look through it; OK on a person shows
   their movies and series (with the character they played, or their job), OK on one of those its Cast & more, and so on. BACK goes up a level

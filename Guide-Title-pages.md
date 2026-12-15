@@ -18,6 +18,7 @@ and person pages you came by.
   start*: its saved source from 0:00, or, with no source saved (a place Trakt brought from
   another device), the episode's page, where *▶ Play best from the start* and every source
   then play from the beginning.
+- **DOWN past a season's last episode** opens the next season.
 - **Hold OK on a season** to mark that season, seasons 1 to N, or the whole series watched or
   unwatched, or (with Trakt connected) to *Rate Season N on Trakt*.
 - **Hold OK on an episode** for its *Details*, to mark it, to mark everything up to it, or
