@@ -26,7 +26,7 @@
 Two parts: **Continue Watching**, a grid of what you can play now (newest first, scrolling
 down however many it holds), and below it a row, **Upcoming**: the shows
 whose next episode hasn't aired yet (watched up to S6E5 with S6E6 out on 20 Oct) or that
-aren't out at all, the soonest first, each tagged with when ("Airs Mon 20 Oct", or "Not out
+aren't out or listed yet, the soonest first, each tagged with when ("Airs Mon 20 Oct", or "Not out
 yet"). A show moves up to Continue Watching by itself once its episode is out. A row with
 nothing in it isn't shown, its title neither. A **Library** row (your Stremio or Nuvio Library)
 ends with **See all ›**: all of it in Discover, by type and Library.

@@ -75,6 +75,10 @@ An Xtream account's films and series come with its channels, as do a Stalker por
 - **The channel list:** LEFT while a channel plays (or *≡ Channels* on the quick bar). Your
   favorites, then each group; ←/→ the group, ↑/↓ the channel, with what's on now and next. OK
   watches it, and CH+ / CH− then go through that group.
+- **A second channel** (Menu › *Second channel*, where the [Multiview test](Settings-Diagnostics#multiview-test)
+  played 2 at once): a channel in a small, silent picture over anything you watch; its menu swaps,
+  moves or closes it. Over a film, *Watch it full screen* pauses the film (CH+ / CH− change the
+  channel, OK or BACK go back). Not DRM, YouTube or one-connection playlists.
 - **The channel browser** (Settings › Home › *IPTV tab*): the IPTV tab as groups (addons' TV
   feeds last), a group's channels with what's on now, and the focused one's now and next. In the
   channels, the groups fold to a strip for room; RIGHT on a channel shows the next group. OK watches it, hold OK for its menu. *With preview*: rest on a channel and it plays in the box below, with sound;

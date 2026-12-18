@@ -12,6 +12,7 @@ do; there's nothing else to set up.
   Watching, and the shows you're watching are there on their next episode ("Next episode · from
   Trakt"). An episode you left part-way and have since watched past, here or on another device,
   gives way to the next one.
+- **Shows Trakt splits in two** are matched back to your addon's show.
 - **To Trakt:** what you play here (where you stopped, once past the first minute; watched when
   the credits start), and what you mark watched or not watched by hand. Ratings you give (hold
   OK on a poster or a season › *Rate on Trakt*).
