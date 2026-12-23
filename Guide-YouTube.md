@@ -2,7 +2,7 @@
 
 # YouTube
 
-StremioK has its own YouTube, through its bundled service: nothing to install, no account.
+StremioK has its own YouTube, through its bundled service: nothing to install, no account needed.
 
 ## Your YouTube catalogs
 
@@ -15,6 +15,10 @@ Settings › Content › **YouTube** (see the [settings reference](Settings-Cont
 - **YouTube in Search** (On by default) adds **YouTube · Videos**, **YouTube · Channels** and
   **YouTube · Live now** rows to Search.
 - **Hold OK on a YouTube channel or playlist card** (in Search, or an addon's) to add it.
+- **YouTube account** (optional): sign in with a code on your phone for a **Subscriptions** row
+  (your channels' newest videos) and **+ Add my channels and lists** (private lists, Watch later
+  and Liked videos too). Videos play as they do signed out: it doesn't unlock any YouTube refuses.
+- **A video YouTube refuses** offers YouTube from your Streaming apps.
 - **+ Copy from YouTubio** (with a YouTubio addon installed): its catalogs become yours, then
   it offers to remove the YouTubio addon. Its own feeds that need its sign-in (subscriptions,
   watch later) aren't copied.

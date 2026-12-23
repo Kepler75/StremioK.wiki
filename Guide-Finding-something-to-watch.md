@@ -58,7 +58,7 @@ ends with **See all ›**: all of it in Discover, by type and Library.
 
 📅, after Watching, a row a day.
 
-- **Coming up:** the episodes of the shows in Watching airing in the next 60 days, each card
+- **Coming up:** the next 60 days' episodes of the shows in Watching or watched lately, each card
   tagged with its episode (S2E5) and its title in the strip above; several of a show's
   episodes on one day are in their order. OK opens the show on that episode.
 - **Watched** (below, behind *▸ Watched: the last 30 days*, so scrolling down the coming days doesn't run

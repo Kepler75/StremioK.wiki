@@ -4,8 +4,9 @@
 
 A movie opens on its sources. A series opens on its seasons and episodes. Each page has the
 title's **logo** when it has one, a **ratings line** (IMDb, Rotten Tomatoes, audience score,
-Metacritic, Letterboxd) with an MDBList key, and its synopsis. BACK returns through the title
-and person pages you came by.
+Metacritic, Letterboxd) with an MDBList key, and its synopsis. With a TMDB key, the name,
+synopsis and genres come in StremioK's language (Settings › Content › Integrations › *Details
+language*). BACK returns through the title and person pages you came by.
 
 ## Seasons and episodes
 
