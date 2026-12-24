@@ -31,7 +31,8 @@ Home's **Local** tab shows the USB drives plugged into the TV.
 - **Hold OK on a video:** *Play*, *Title page*, *Mark watched / not watched*, *Match to a title…*
   (movie or series, the name to search, then one of the results; a show's episodes all follow),
   *Not a movie or episode*, *Back to the automatic match*, *🗑 Delete from the USB drive…*
-  (asked first; its subtitle and audio files beside it go too; not on a network folder).
+  (asked first; its subtitle and audio files beside it go too; not on a network folder; while
+  it's in the Downloads list, *Remove from the downloads list*).
 
 ## Indexing a drive
 
@@ -74,6 +75,6 @@ drive*, or UP › *⬇ Download* while it plays.
   else; closing StremioK may stop it, and it picks up where it stopped when you start again.
 - The **Downloads** list is at the top of the Local tab while it has anything: each with its
   progress, speed and time left, or done, or what went wrong. OK on one: *Cancel* (its partial
-  file deleted), *Retry*, *Remove from the list*, or, done, *Delete the file from the USB drive*.
+  file deleted), *Retry*, or *Remove from the list* (the file stays).
 - Done, it's at once a source on its title page ("💾 USB drive"), matched to the title it was
   downloaded for, with its subtitle file.
