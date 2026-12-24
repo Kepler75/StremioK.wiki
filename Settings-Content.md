@@ -65,6 +65,9 @@ own folders. Not in a Kids profile.
 | *Trakt sync* | *Sync now*, *Let them go* | When it last synced, changes waiting, and any Trakt refused with what it said. |
 | *Nuvio account* | connect; *Sync now*, *Disconnect* | Kept in step with a Nuvio profile: progress, watched marks, Library. |
 | *Stremio account* | connect; *Sync now*, *Disconnect* | See [Your Stremio account](Guide-Your-Stremio-account). |
+| *Home Assistant (MQTT)* | **off** / on; the broker, a user and password, the TV's name | What's playing, shown in Home Assistant. See [Home Assistant](Home-Assistant). |
+| *Accept commands* | **off** / on | Home Assistant's buttons, audio and subtitle choices, and *Open* work StremioK. |
+| *Play links* | **off** / on | *Open* plays web addresses too (privately). Shown with *Accept commands* on. |
 
 ## IPTV
 

@@ -84,3 +84,4 @@
 - [Developer guide](Developer-guide)
 - [Translating](Translating)
 - [Nuvio plugins](Nuvio-plugins)
+- [Home Assistant](Home-Assistant)
